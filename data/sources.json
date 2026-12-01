@@ -773,6 +773,52 @@
         "Duplicate entries in sources.json noted (25 URLs with 2-3 entries each from re-evaluations) — not cleaned this run, flagged for a maintenance pass."
       ],
       "notes": "Git section open question (deadline 2026-11-30) RESOLVED: rabeeh-ta/herdr-git-graph listed this run, Git section now has 2 active entries (devashish2203/herdr-worktrunk + rabeeh-ta/herdr-git-graph). Crokily/herdr-lazygit remains in probation (push 2026-09-14=70d, stale). Open human questions: (1) PolyForm Noncommercial (missuo/herdrm, 798★) — settle by 2026-12-07; (2) SUL-1.0/NOASSERTION (sisyphuslabs/dori-superagent, 258★) — settle by 2026-11-30 URGENT; (3) Orchestration split vs expand — 8+ entries blocked waiting; (4) Articles split vs expand — 10+ entries at sighting 3 blocked; (5) natori-hrj/herdr-lazy vs speardragon/herdr-plugin-manager overlap; (6) HN thread 50298436 (sighting 3, Discussion) — confirm listing; (7) senna-lang/herdr-agent-usage vs levi-qiao/herdr-agent-usage overlap; (8) yankewei/herdr-focus-notify needs section assignment."
+    },
+    {
+      "date": "2026-12-01",
+      "verified": 132,
+      "unverified": [
+        "github-com-minchenlee-flockbook",
+        "timtech4u-medium-com-the-machine-can-live-anywhere-herdr-is-how-you-sit-down-at-it-1f1c443",
+        "medium-com-haberlah-from-ide-to-cli-to-meta-harness-ab63ba3144ae"
+      ],
+      "searched": "marketplace (105 ≥25 stars from topic:herdr-plugin, 2279 total; 50 from topic:herdr), GitLab (0), Codeberg (0), Reddit (not reachable), HN (desktop app thread confirmed), articles (farmdev.com, productiongrade.substack.com, portablecode.info, zenn.dev/*, madflex.de all 200)",
+      "changes": "11 listed: furkankly/zoetrope (Reviewing), MattJColes/herdr-web-browser (Browsers), h3nock/remux (Phone), yuk1ty/herdr-spreader (Navigation), lmilojevicc/herdr-splits.nvim (Editor), numbrone (Orchestration), agents-pixel-dungeon (Extras), pi-workflows (Extras), HN-50298436 (Discussion), farmdev.com (Articles), productiongrade.substack.com (Articles); 7 retired: herdrchat, herdr-drovr, herdr-lantern, herdr-floax, herdr-beads, blog.debedb.com, coles.codes/herding",
+      "trending": "1 growth item updated (53,819 stars, 2,279 marketplace repos, herdr-core crossed 1k); no items expired (v0.9.2 expires 2026-12-08)",
+      "probation": [
+        "benkraus/herdr-mobile — strike 1, 92d stale",
+        "DanielOu1208/agentslate — strike 1, 112d stale",
+        "Crokily/herdr-lazygit — strike 1, 78d stale",
+        "aemrebarut/herdr-dagr — strike 1, 100d stale",
+        "robbyrussell/herdr-ohmyzsh — strike 1, 83d stale",
+        "speardragon/herdr-yazi — strike 1, 104d stale",
+        "AndrewJacop/pi-herdr — strike 1, 65d stale",
+        "eliasstravik/herdr-agent-progress — strike 1, 77d stale",
+        "brogrammerMW/herdr-voice — strike 1, 66d stale",
+        "JanTvrdik/herdr-command-palette (s1) — strike 1, 155d stale",
+        "NathanFlurry/herdr-plugin-jj-workspace (s1) — strike 1, 89d stale",
+        "nikok6/herdr-mirror (s1) — strike 1, 86d stale",
+        "ogulcancelik/herdr-browser (s1) — strike 1, 101d stale",
+        "cloudmanic/herdr-plus (s1) — strike 1, 88d stale",
+        "razajamil/herdr-plugin-workspace-manager (s1) — strike 1, 100d stale",
+        "madarco/agentbox-herdr-plugin (s1) — strike 1, 160d stale",
+        "osolmaz/ghzinga (s1) — strike 1, 86d stale",
+        "fkiene/llmtrim-herdr (s1) — strike 1, 152d stale",
+        "rjyo/herdr-window-title-sync (s1) — strike 1, 158d stale",
+        "7 candidates promoted to probation: namedrop, whosup, cockpit, herdr-mods, senna-lang/herdr-agent-usage, proqi, herdr-resurrect (all cap-blocked)",
+        "SaifHarding/herdr-cloudflare — sighting 2 → probation"
+      ],
+      "candidates": [
+        "kccarlos/herdr-sheepdog — sighting 1 of 3, 26 stars, voice agent harness",
+        "CodeForBreakfast/beady-eye — sighting 1 of 3, 32 stars, beads tracker visualizer",
+        "ChmaraX/herdr-chat — sighting 1 of 3, 37 stars, native chat in Herdr",
+        "madarco/agentbox — sighting 1 of 3, 589 stars, sandboxed VM runner with herdr-plugin.toml",
+        "taxueseek/session-digger — rejected: not Herdr-specific",
+        "lamngockhuong/termote — rejected: tmux/psmux/Herdr general streamer",
+        "Unayung/herdr-watch — strike 1, 109d stale",
+        "plannotator/herdr-plannotator — strike 1, 125d stale",
+        "ykushch/notchagent — strike 1, 113d stale"
+      ]
     }
   ],
   "sources": [
@@ -784,16 +830,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 52409,
+        "stars": 53819,
         "license": "Apache-2.0",
-        "last_push": "2026-11-19",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": true,
       "last_change": null,
@@ -807,8 +853,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -830,8 +876,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -850,8 +896,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -870,8 +916,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -890,8 +936,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -910,16 +956,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 1016,
+        "stars": 1037,
         "license": "MIT",
-        "last_push": "2026-11-21",
+        "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -933,16 +979,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 723,
+        "stars": 727,
         "license": "MIT",
         "last_push": "2026-11-07",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -956,16 +1002,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 554,
+        "stars": 565,
         "license": "MIT",
-        "last_push": "2026-11-21",
+        "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -979,8 +1025,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -988,7 +1034,7 @@
         "license": "MIT",
         "last_push": "2026-11-05",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -999,23 +1045,23 @@
       "url": "https://github.com/yuk1ty/herdr-spreader",
       "title": "herdr-spreader",
       "section": "Navigation and layout",
-      "status": "probation",
+      "status": "listed",
       "first_seen": "2026-08-12",
-      "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 146,
+        "stars": 145,
         "license": "MIT",
-        "last_push": "2026-11-18",
+        "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. Moved to probation 2026-10-25: push 2026-08-16 = 70 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. | 2026-11-16: push 2026-11-16 — recovers from staleness (was 85 days). Active. Recovered from staleness; active 2 consecutive audits as of 2026-11-23."
+      "last_change": "2026-12-01",
+      "notes": "Spread and distribute your workspace across Herdr sessions; pane-layout manager and session spreader with hot-reload. 145 stars; sighting 3 of 3, listed; herdr-drovr retired to make room."
     },
     {
       "id": "github-com-andrewchng-herdr-sessionizer",
@@ -1025,8 +1071,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1034,7 +1080,7 @@
         "license": "MIT",
         "last_push": "2026-10-26",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1048,9 +1094,9 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 47,
@@ -1060,8 +1106,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-08-29",
-      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. | 2026-08-29: fell below the bar — no push in 61 days (last push 2026-06-29), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (75 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (77 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (85 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (91 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (98 days since 2026-06-29); probation continues, no strike."
+      "last_change": "2026-12-01",
+      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. | 2026-08-29: fell below the bar — no push in 61 days (last push 2026-06-29), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (75 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (77 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (85 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (91 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (98 days since 2026-06-29); probation continues, no strike. Strike 1: stale: 155 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-devashish2203-herdr-worktrunk",
@@ -1071,8 +1117,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1080,7 +1126,7 @@
         "license": "MIT",
         "last_push": "2026-11-13",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1094,9 +1140,9 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-26",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 48,
@@ -1106,8 +1152,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Past 60-day liveness bar (67 days since last push). CHANGED to probation; not a strike."
+      "last_change": "2026-12-01",
+      "notes": "Past 60-day liveness bar (67 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 89 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-AltanS-collie",
@@ -1117,16 +1163,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 1694,
+        "stars": 1734,
         "license": "MIT",
-        "last_push": "2026-11-22",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-12: scope broadened — Collie now connects to one multiplexer per instance (Herdr, tmux, or zellij), added 2026-08-19 via its mux contract and zellij adapter and missed by the 2026-08-29 and 2026-09-08 audits. README states Herdr is the primary supported target in 1.0 and tmux/zellij are experimental. Still Herdr-specific; stays listed, not a strike.",
@@ -1140,16 +1186,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
         "stars": 457,
         "license": "NOASSERTION",
-        "last_push": "2026-11-23",
+        "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1163,9 +1209,9 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-25",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 266,
@@ -1175,8 +1221,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike."
+      "last_change": "2026-12-01",
+      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 86 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-0cv-herdr-mobile-relay",
@@ -1186,16 +1232,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 391,
+        "stars": 395,
         "license": "NOASSERTION",
-        "last_push": "2026-11-21",
+        "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1209,16 +1255,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 117,
+        "stars": 118,
         "license": "MIT",
         "last_push": "2026-11-02",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1229,23 +1275,23 @@
       "url": "https://github.com/lmilojevicc/herdr-splits.nvim",
       "title": "herdr-splits.nvim",
       "section": "Editor integration",
-      "status": "probation",
+      "status": "listed",
       "first_seen": "2026-08-12",
-      "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
         "stars": 69,
         "license": "MIT",
         "last_push": "2026-11-11",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. Moved to probation 2026-10-25: push 2026-08-17 = 69 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. | 2026-11-16: push 2026-11-11 — recovers from staleness (was 84 days). Active. Recovered from staleness; active 2 consecutive audits as of 2026-11-23."
+      "last_change": "2026-12-01",
+      "notes": "Neovim plugin that syncs Herdr splits with Neovim splits: navigate between them with the same keys, follow the agent's file-open events, and jump to the agent pane from Neovim. 69 stars; sighting 3 of 3, listed."
     },
     {
       "id": "github-com-ogulcancelik-herdr-browser",
@@ -1255,20 +1301,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
-        "stars": 361,
+        "stars": 363,
         "license": "MIT",
         "last_push": "2026-08-22",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. Moved to probation 2026-10-25: push 2026-08-22 = 64 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal."
+      "last_change": "2026-12-01",
+      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. Moved to probation 2026-10-25: push 2026-08-22 = 64 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 101 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-cloudmanic-herdr-plus",
@@ -1278,20 +1324,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-26",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
-        "stars": 385,
+        "stars": 388,
         "license": "MIT",
         "last_push": "2026-09-04",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Past 60-day liveness bar (66 days since last push). CHANGED to probation; not a strike."
+      "last_change": "2026-12-01",
+      "notes": "Past 60-day liveness bar (66 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 88 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "joshfinnie-com-blog-switching-to-herdr",
@@ -1301,8 +1347,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1324,8 +1370,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1347,8 +1393,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1370,8 +1416,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1395,12 +1441,12 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 317,
+        "stars": 333,
         "license": "MIT",
         "last_push": "2026-11-14",
         "kind": "github",
@@ -1487,9 +1533,9 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 49,
@@ -1499,8 +1545,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "From the marketplace sweep of all 25+ star repositories. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal."
+      "last_change": "2026-12-01",
+      "notes": "From the marketplace sweep of all 25+ star repositories. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 100 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-fullerzz-herdr-plugin-sesh",
@@ -1510,16 +1556,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 52,
+        "stars": 53,
         "license": "MIT",
-        "last_push": "2026-11-22",
+        "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1533,16 +1579,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 1550,
+        "stars": 1554,
         "license": "MIT",
-        "last_push": "2026-11-21",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-08-29",
@@ -1556,20 +1602,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
-        "stars": 35,
+        "stars": 36,
         "license": "MIT",
         "last_push": "2026-06-24",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-08-29",
-      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 66 days (last push 2026-06-24), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (80 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (82 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (90 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (96 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (103 days since 2026-06-24); probation continues, no strike."
+      "last_change": "2026-12-01",
+      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 66 days (last push 2026-06-24), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (80 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (82 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (90 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (96 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (103 days since 2026-06-24); probation continues, no strike. Strike 1: stale: 160 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-zenbu-labs-terminal-browser",
@@ -1579,16 +1625,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 4756,
+        "stars": 5151,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1602,9 +1648,9 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-26",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 89,
@@ -1614,8 +1660,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike."
+      "last_change": "2026-12-01",
+      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 86 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-iurysza-termscope",
@@ -1625,16 +1671,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 70,
+        "stars": 71,
         "license": "MIT",
-        "last_push": "2026-11-09",
+        "last_push": "2026-11-26",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1648,16 +1694,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 321,
+        "stars": 333,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1671,9 +1717,9 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 62,
@@ -1683,8 +1729,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-09-08: last push 2026-07-02, 68 days — past the 60-day liveness bar. Probation, not a strike; removed from the README until it is pushed again.",
-      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-09-08: flagged as the weakest listed entry on 2026-08-29 and re-checked first this run, as planned; it has since crossed the liveness bar. | 2026-09-12: still past the 60-day liveness bar (72 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (74 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (82 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (88 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (95 days since 2026-07-02); probation continues, no strike."
+      "last_change": "2026-12-01",
+      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-09-08: flagged as the weakest listed entry on 2026-08-29 and re-checked first this run, as planned; it has since crossed the liveness bar. | 2026-09-12: still past the 60-day liveness bar (72 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (74 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (82 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (88 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (95 days since 2026-07-02); probation continues, no strike. Strike 1: stale: 152 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-rjyo-herdr-window-title-sync",
@@ -1694,9 +1740,9 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 39,
@@ -1706,8 +1752,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-08-29",
-      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 64 days (last push 2026-06-26), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (78 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (80 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (88 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (94 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (101 days since 2026-06-26); probation continues, no strike."
+      "last_change": "2026-12-01",
+      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 64 days (last push 2026-06-26), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (78 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (80 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (88 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (94 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (101 days since 2026-06-26); probation continues, no strike. Strike 1: stale: 158 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-sh1ma-herdr-auto-title",
@@ -1809,16 +1855,16 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 151,
+        "stars": 152,
         "license": "MIT",
         "last_push": "2026-11-22",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1832,16 +1878,16 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 167,
+        "stars": 168,
         "license": "MIT",
         "last_push": "2026-10-07",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1855,20 +1901,20 @@
       "status": "probation",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-26",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
-        "stars": 66,
+        "stars": 67,
         "license": "MIT",
         "last_push": "2026-08-31",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Past 60-day liveness bar (70 days since last push). CHANGED to probation; not a strike."
+      "last_change": "2026-12-01",
+      "notes": "Past 60-day liveness bar (70 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 92 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-DanielOu1208-agentslate",
@@ -1878,9 +1924,9 @@
       "status": "probation",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
         "stars": 28,
@@ -1890,8 +1936,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Sighting 3 of 3, listed. iPhone remote keypad for supervising Herdr agents over Tailscale; requires Herdr 0.8.0+ for live control, ships an offline demo mode. Mac side installs via Homebrew. | 2026-09-14: Phase 5 weakest-entry review, second audit running: 30 stars, flat since 2026-08-29, last push 2026-08-11 (34 days). Still clears every bar, so no action; past the liveness bar from 2026-10-11 if nothing lands. Moved to probation 2026-10-25: push 2026-08-11 = 75 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 3 of 3, listed. iPhone remote keypad for supervising Herdr agents over Tailscale; requires Herdr 0.8.0+ for live control, ships an offline demo mode. Mac side installs via Homebrew. | 2026-09-14: Phase 5 weakest-entry review, second audit running: 30 stars, flat since 2026-08-29, last push 2026-08-11 (34 days). Still clears every bar, so no action; past the liveness bar from 2026-10-11 if nothing lands. Moved to probation 2026-10-25: push 2026-08-11 = 75 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 112 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-alexei-led-ccgram",
@@ -1924,16 +1970,16 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 211,
+        "stars": 208,
         "license": "MIT",
         "last_push": "2026-10-22",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1970,8 +2016,8 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -1990,11 +2036,11 @@
       "url": "https://blog.debedb.com/2026/07/26/herdr-and-cmux-two-shapes-of-the-same-agent-multiplexer/",
       "title": "herdr and cmux: two shapes of the same agent multiplexer",
       "section": "Articles",
-      "status": "listed",
+      "status": "retired",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2005,8 +2051,8 @@
         "method": "HTTP 200 verified 2026-10-25"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 3 of 3, listed. Published 2026-07-26. Substantive comparison with named Herdr limitations and a stated review date of 2027-01. Caveat to weigh at sighting 3: the author says outright he has not run Herdr in anger, so it is stronger on cmux than on Herdr."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 3 of 3, listed. Published 2026-07-26. Substantive comparison with named Herdr limitations and a stated review date of 2027-01. Caveat to weigh at sighting 3: the author says outright he has not run Herdr in anger, so it is stronger on cmux than on Herdr. Retired 2026-12-01: author explicitly noted they had not run Herdr in anger, making it the weakest article by the standard bar; replaced by farmdev.com (first-hand with demo video)."
     },
     {
       "id": "news-ycombinator-com-item?id=48756578",
@@ -2016,8 +2062,8 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2041,8 +2087,8 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2273,8 +2319,8 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2282,7 +2328,7 @@
         "license": "MIT",
         "last_push": "2026-10-20",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2296,16 +2342,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 386,
+        "stars": 397,
         "license": "MIT",
-        "last_push": "2026-11-17",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2319,20 +2365,20 @@
       "status": "probation",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-09-14",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
-        "stars": 46,
+        "stars": 48,
         "license": "MIT",
         "last_push": "2026-09-14",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-16: moved from listed to probation. Push 2026-09-14 is 63 days past the 60-day liveness bar.",
-      "notes": "Sighting 2 of 3. Runs lazygit in a Herdr sidebar pane with AI-generated commit messages. Exactly at the star bar — watch for it dropping below 25 before sighting 3. | 2026-09-12: re-verified off-cycle, sighting not advanced. 57 days since last push (2026-07-17): crosses the 60-day liveness bar on 2026-09-15 unless pushed, which would reset it to candidate. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-14: pushed today (2026-09-14) after 59 days, so the 2026-09-15 liveness crossing flagged last run no longer applies. 33 stars. | 2026-09-22: Sighting 3 of 3, listed (34 stars, MIT, pushed 2026-09-14). 24 days after first sight, 14 after the sighting-2 check. | 2026-11-16: probation — push 2026-09-14 is 63 days. Flagged at Nov 9 audit as crossing bar 2026-11-13 if no push."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 2 of 3. Runs lazygit in a Herdr sidebar pane with AI-generated commit messages. Exactly at the star bar — watch for it dropping below 25 before sighting 3. | 2026-09-12: re-verified off-cycle, sighting not advanced. 57 days since last push (2026-07-17): crosses the 60-day liveness bar on 2026-09-15 unless pushed, which would reset it to candidate. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-14: pushed today (2026-09-14) after 59 days, so the 2026-09-15 liveness crossing flagged last run no longer applies. 33 stars. | 2026-09-22: Sighting 3 of 3, listed (34 stars, MIT, pushed 2026-09-14). 24 days after first sight, 14 after the sighting-2 check. | 2026-11-16: probation — push 2026-09-14 is 63 days. Flagged at Nov 9 audit as crossing bar 2026-11-13 if no push. Strike 1: stale: 78 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-ImArtisann-zed-herdr",
@@ -2342,8 +2388,8 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2351,7 +2397,7 @@
         "license": "MIT",
         "last_push": "2026-10-06",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2365,8 +2411,8 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2374,7 +2420,7 @@
         "license": "MIT",
         "last_push": "2026-11-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2388,16 +2434,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 929,
+        "stars": 959,
         "license": "Apache-2.0",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2411,43 +2457,43 @@
       "status": "probation",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
-        "stars": 155,
+        "stars": 157,
         "license": "Apache-2.0",
         "last_push": "2026-08-23",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Sighting 2 of 3. Renders an agent swarm as a live orchestration DAG — attempts, review gates, evidence — in a Herdr split pane. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-22: Sighting 3 of 3, listed (85 stars, Apache-2.0, pushed 2026-08-23). Filed under 'Orchestration and agent status' rather than 'Extras' — see the audit's Extras split decision. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 2 of 3. Renders an agent swarm as a live orchestration DAG — attempts, review gates, evidence — in a Herdr split pane. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-22: Sighting 3 of 3, listed (85 stars, Apache-2.0, pushed 2026-08-23). Filed under 'Orchestration and agent status' rather than 'Extras' — see the audit's Extras split decision. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 100 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-aigorahub-herdr-lantern",
       "url": "https://github.com/aigorahub/herdr-lantern",
       "title": "herdr-lantern",
       "section": "Orchestration and agent status",
-      "status": "listed",
+      "status": "retired",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 76,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 2 of 3. Attention-routing Herdr plugin: surfaces which agent in the herd needs you and what it's working toward. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-22: Sighting 3 of 3, listed (67 stars, MIT, pushed 2026-09-06). Filed under 'Orchestration and agent status' rather than 'Extras' — see the audit's Extras split decision."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 2 of 3. Attention-routing Herdr plugin: surfaces which agent in the herd needs you and what it's working toward. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-22: Sighting 3 of 3, listed (67 stars, MIT, pushed 2026-09-06). Filed under 'Orchestration and agent status' rather than 'Extras' — see the audit's Extras split decision. Retired 2026-12-01: replaced by stevenmichaelthomas/numbrone (144★, Orchestration) at 1.9× stars; herdr-lantern's agent-focus jump is covered by other orchestration entries."
     },
     {
       "id": "github-com-jeffarese-herdr-bar",
@@ -2457,16 +2503,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 223,
+        "stars": 226,
         "license": "MIT",
-        "last_push": "2026-11-21",
+        "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2480,16 +2526,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 163,
+        "stars": 167,
         "license": "MIT",
-        "last_push": "2026-11-20",
+        "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -2503,16 +2549,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 786,
+        "stars": 809,
         "license": "MIT",
-        "last_push": "2026-11-22",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2526,16 +2572,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 330,
+        "stars": 328,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-14: repository renamed powerfooI/herdr-studio -> powerfooI/roamgate (HTTP 301 from the API and from github.com). URL, id, and title updated; not a strike.",
@@ -2549,16 +2595,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 2276,
+        "stars": 2295,
         "license": "MIT",
-        "last_push": "2026-11-19",
+        "last_push": "2026-11-24",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2595,20 +2641,20 @@
       "status": "probation",
       "first_seen": "2026-09-12",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 798,
+        "stars": 797,
         "license": "NOASSERTION",
         "last_push": "2026-11-13",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-12: license appeared (PolyForm Noncommercial 1.0.0, 2026-09-10). Re-promoted from rejected to candidate, sighting 1 of 3.",
-      "notes": "Native macOS console for Herdr's coding agents and their live terminals across devices — clearly Herdr-specific and 639 stars, but ships no license. High-priority recheck: list the moment one appears. | 2026-09-12: Re-promoted: a license appeared, so it re-enters Phase 3 from candidate like pi-bellwether and herdr-nvim did on 2026-08-29. The license is source-available and noncommercial, not open source — it forbids commercial use, which covers most people running Herdr at work. The documented bar says 'licensed', not 'open source', so it qualifies as written; if it reaches sighting 3 the entry must say 'noncommercial use only' the way whip flags AGPL, and a human should confirm noncommercial licenses are acceptable before it is listed. | 2026-09-14: re-verified 2 days after first sight, still PolyForm Noncommercial 1.0.0 (API reports NOASSERTION), 684 stars. The human policy call on noncommercial licenses is still open; it cannot reach sighting 3 before 2026-10-03, so nothing depends on it yet. | 2026-09-22: Sighting 2 of 3 (10 days after first sight). 709 stars, PolyForm-Noncommercial-1.0.0, pushed 2026-09-21. Earliest listing: the first audit on or after 2026-10-03. LICENSE.md re-read: still PolyForm Noncommercial 1.0.0. The noncommercial policy question must be settled by a human before its sighting 3 (earliest 2026-10-03). | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-12, 16 days ago, under the three-week floor; earliest listing 2026-10-03. | 2026-09-28: LICENSE.md re-read: still PolyForm Noncommercial 1.0.0 (the API reports NOASSERTION). Held at sighting 2 until the noncommercial-license question is settled by a human. | 2026-10-05: Still qualifies on all bars except the unresolved noncommercial license question (PolyForm Noncommercial 1.0.0, NOASSERTION via API). 740 stars, pushed 2026-10-04. The human policy question from 2026-09-22 is still open and past its own deadline of 2026-10-03. Entry held at sighting 2 pending human decision; it should not advance past this point without explicit approval. | 2026-11-16: sighting 3 of 3. Held — PolyForm Noncommercial 1.0.0 license (NOASSERTION via API). Human question open since 2026-09-22, now past 2nd deadline. Must be resolved before listing — settle by 2026-12-07."
+      "notes": "Native macOS console for Herdr's coding agents and their live terminals across devices — clearly Herdr-specific and 639 stars, but ships no license. High-priority recheck: list the moment one appears. | 2026-09-12: Re-promoted: a license appeared, so it re-enters Phase 3 from candidate like pi-bellwether and herdr-nvim did on 2026-08-29. The license is source-available and noncommercial, not open source — it forbids commercial use, which covers most people running Herdr at work. The documented bar says 'licensed', not 'open source', so it qualifies as written; if it reaches sighting 3 the entry must say 'noncommercial use only' the way whip flags AGPL, and a human should confirm noncommercial licenses are acceptable before it is listed. | 2026-09-14: re-verified 2 days after first sight, still PolyForm Noncommercial 1.0.0 (API reports NOASSERTION), 684 stars. The human policy call on noncommercial licenses is still open; it cannot reach sighting 3 before 2026-10-03, so nothing depends on it yet. | 2026-09-22: Sighting 2 of 3 (10 days after first sight). 709 stars, PolyForm-Noncommercial-1.0.0, pushed 2026-09-21. Earliest listing: the first audit on or after 2026-10-03. LICENSE.md re-read: still PolyForm Noncommercial 1.0.0. The noncommercial policy question must be settled by a human before its sighting 3 (earliest 2026-10-03). | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-12, 16 days ago, under the three-week floor; earliest listing 2026-10-03. | 2026-09-28: LICENSE.md re-read: still PolyForm Noncommercial 1.0.0 (the API reports NOASSERTION). Held at sighting 2 until the noncommercial-license question is settled by a human. | 2026-10-05: Still qualifies on all bars except the unresolved noncommercial license question (PolyForm Noncommercial 1.0.0, NOASSERTION via API). 740 stars, pushed 2026-10-04. The human policy question from 2026-09-22 is still open and past its own deadline of 2026-10-03. Entry held at sighting 2 pending human decision; it should not advance past this point without explicit approval. | 2026-11-16: sighting 3 of 3. Held — PolyForm Noncommercial 1.0.0 license (NOASSERTION via API). Human question open since 2026-09-22, now past 2nd deadline. Must be resolved before listing — settle by 2026-12-07. License still NOASSERTION (noncommercial PolyForm); not promoted. (2026-12-01)"
     },
     {
       "id": "github-com-ragamo-herdr-flock",
@@ -2802,16 +2848,16 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 156,
+        "stars": 161,
         "license": "AGPL-3.0",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-08: repository renamed KaminariOS/whip -> kosumic/whip (HTTP 301). URL updated; not a strike.",
@@ -2825,16 +2871,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 299,
+        "stars": 308,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2848,16 +2894,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 58,
+        "stars": 59,
         "license": "MIT",
         "last_push": "2026-10-28",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2917,16 +2963,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 60,
+        "stars": 62,
         "license": "MIT",
         "last_push": "2026-11-16",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2940,16 +2986,16 @@
       "status": "probation",
       "first_seen": "2026-09-08",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 32,
+        "stars": 33,
         "license": "MIT",
         "last_push": "2026-10-11",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2963,20 +3009,20 @@
       "status": "candidate",
       "first_seen": "2026-09-08",
       "listed_since": null,
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-25",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
-        "stars": 31,
+        "stars": 32,
         "license": "MIT",
         "last_push": "2026-08-14",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Sighting 1 of 3. Agent status from Herdr on an Apple Watch. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified, still qualifies; sighting not advanced: 6 days after first sight, short of a weekly interval. Advances to sighting 2 at the first audit on or after 2026-09-15. | 2026-09-22: Sighting 2 of 3 (14 days after first sight). 28 stars, MIT, pushed 2026-08-14. Earliest listing: the first audit on or after 2026-09-29. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-08, 20 days ago, under the three-week floor; earliest listing 2026-09-29. | 2026-10-05: Still qualifies (sighting 3, 27 days since first seen 2026-09-08, 29 stars, 52 days since push). Extras section reached 8 entries (soft cap) at this run's listings; deferred — will list at next audit when section opens up or if an incumbent exits. Sighting count advanced to 3 to reflect that it has now been verified three times. Reset to candidate 2026-10-25: push 2026-08-14 = 72 days past the 60-day liveness bar. Per Phase 3: a candidate that stops qualifying resets to candidate. Sightings reset to 1. | 2026-11-16: still stale (push 2026-08-14 = 94 days). Cannot advance."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Agent status from Herdr on an Apple Watch. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified, still qualifies; sighting not advanced: 6 days after first sight, short of a weekly interval. Advances to sighting 2 at the first audit on or after 2026-09-15. | 2026-09-22: Sighting 2 of 3 (14 days after first sight). 28 stars, MIT, pushed 2026-08-14. Earliest listing: the first audit on or after 2026-09-29. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-08, 20 days ago, under the three-week floor; earliest listing 2026-09-29. | 2026-10-05: Still qualifies (sighting 3, 27 days since first seen 2026-09-08, 29 stars, 52 days since push). Extras section reached 8 entries (soft cap) at this run's listings; deferred — will list at next audit when section opens up or if an incumbent exits. Sighting count advanced to 3 to reflect that it has now been verified three times. Reset to candidate 2026-10-25: push 2026-08-14 = 72 days past the 60-day liveness bar. Per Phase 3: a candidate that stops qualifying resets to candidate. Sightings reset to 1. | 2026-11-16: still stale (push 2026-08-14 = 94 days). Cannot advance. Strike 1: stale: 109 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-speardragon-herdr-plugin-manager",
@@ -2986,16 +3032,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 88,
+        "stars": 90,
         "license": "MIT",
         "last_push": "2026-10-19",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3009,16 +3055,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 40,
+        "stars": 41,
         "license": "MIT",
-        "last_push": "2026-11-02",
+        "last_push": "2026-11-29",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3055,16 +3101,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 185,
+        "stars": 187,
         "license": "Apache-2.0",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3075,23 +3121,23 @@
       "url": "https://github.com/Tyru5/herdr-floax",
       "title": "herdr-floax",
       "section": "Extras",
-      "status": "listed",
+      "status": "retired",
       "first_seen": "2026-10-25",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 29,
+        "stars": 32,
         "license": "MIT",
-        "last_push": "2026-11-08",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Sighting 1 of 3. Floating scratch shell for Herdr in the style of tmux-floax: a toggleable popup, one per workspace. Pushed 2026-07-26, 44 days — closest to the liveness bar of anything admitted this run. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified, still qualifies; sighting not advanced: 6 days after first sight, short of a weekly interval. Advances to sighting 2 at the first audit on or after 2026-09-15. | 2026-09-14: 50 days since last push (2026-07-26): past the 60-day bar from 2026-09-25 unless pushed. | 2026-09-22: Sighting 2 of 3 (14 days after first sight). 27 stars, MIT, pushed 2026-07-26. Crosses the 60-day liveness bar on 2026-09-24 unless pushed. Earliest listing: the first audit on or after 2026-09-29. Advanced, but only 2 days inside the liveness bar. | 2026-09-28: Stopped qualifying at sighting 2: last push 2026-07-26, 64 days, past the 60-day liveness bar. Reset to candidate at sighting 1 per Phase 3 (a candidate that stops qualifying resets); a fresh push lets it start the three sightings again. Not a strike. | 2026-10-05: Still past the 60-day liveness bar; stays at sighting 1. Sighting 2 of 3 (2026-10-25). Previously reset from sighting 2 due to staleness (2026-09-28); now push 2026-10-23 (2 days) — qualifies again. First_seen updated to current cycle (2026-10-25 for three-week floor)."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Floating scratch shell for Herdr in the style of tmux-floax: a toggleable popup, one per workspace. Pushed 2026-07-26, 44 days — closest to the liveness bar of anything admitted this run. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified, still qualifies; sighting not advanced: 6 days after first sight, short of a weekly interval. Advances to sighting 2 at the first audit on or after 2026-09-15. | 2026-09-14: 50 days since last push (2026-07-26): past the 60-day bar from 2026-09-25 unless pushed. | 2026-09-22: Sighting 2 of 3 (14 days after first sight). 27 stars, MIT, pushed 2026-07-26. Crosses the 60-day liveness bar on 2026-09-24 unless pushed. Earliest listing: the first audit on or after 2026-09-29. Advanced, but only 2 days inside the liveness bar. | 2026-09-28: Stopped qualifying at sighting 2: last push 2026-07-26, 64 days, past the 60-day liveness bar. Reset to candidate at sighting 1 per Phase 3 (a candidate that stops qualifying resets); a fresh push lets it start the three sightings again. Not a strike. | 2026-10-05: Still past the 60-day liveness bar; stays at sighting 1. Sighting 2 of 3 (2026-10-25). Previously reset from sighting 2 due to staleness (2026-09-28); now push 2026-10-23 (2 days) — qualifies again. First_seen updated to current cycle (2026-10-25 for three-week floor). Retired 2026-12-01: replaced by JoseValencia125/agents-pixel-dungeon (51★, Extras) which is a unique game-style monitor; herdr-floax at 32★ barely cleared the bar."
     },
     {
       "id": "github-com-eugenioenko-ttt",
@@ -3216,20 +3262,20 @@
       "status": "probation",
       "first_seen": "2026-09-12",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-26",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
-        "stars": 86,
+        "stars": 87,
         "license": "MIT",
         "last_push": "2026-09-09",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Past 60-day liveness bar (61 days since last push). CHANGED to probation; not a strike."
+      "last_change": "2026-12-01",
+      "notes": "Past 60-day liveness bar (61 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 83 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-speardragon-herdr-yazi",
@@ -3239,20 +3285,20 @@
       "status": "probation",
       "first_seen": "2026-09-12",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
-        "stars": 35,
+        "stars": 36,
         "license": "MIT",
         "last_push": "2026-08-19",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Sighting 1 of 3. Thin wrapper opening Yazi in a Herdr split or tab at the triggering pane's directory. Exactly at the 25-star bar. Same author as the candidate speardragon/herdr-plugin-manager. Overlaps the listed herdr-file-viewer and herdr-sidebar only loosely (it is Yazi itself, not a reimplementation). | 2026-09-14: re-verified 2 days after first sight, still qualifies; sighting not advanced. | 2026-09-22: Sighting 2 of 3 (10 days after first sight). 28 stars, MIT, pushed 2026-08-19. Earliest listing: the first audit on or after 2026-10-03. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-12, 16 days ago, under the three-week floor; earliest listing 2026-10-03. | 2026-10-05: Listed at sighting 3 (23 days). Thin Herdr plugin that opens the Yazi file manager inside a Herdr pane, using the pane's current directory from Herdr's context. Moved to probation 2026-10-25: push 2026-08-19 = 67 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Thin wrapper opening Yazi in a Herdr split or tab at the triggering pane's directory. Exactly at the 25-star bar. Same author as the candidate speardragon/herdr-plugin-manager. Overlaps the listed herdr-file-viewer and herdr-sidebar only loosely (it is Yazi itself, not a reimplementation). | 2026-09-14: re-verified 2 days after first sight, still qualifies; sighting not advanced. | 2026-09-22: Sighting 2 of 3 (10 days after first sight). 28 stars, MIT, pushed 2026-08-19. Earliest listing: the first audit on or after 2026-10-03. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-12, 16 days ago, under the three-week floor; earliest listing 2026-10-03. | 2026-10-05: Listed at sighting 3 (23 days). Thin Herdr plugin that opens the Yazi file manager inside a Herdr pane, using the pane's current directory from Herdr's context. Moved to probation 2026-10-25: push 2026-08-19 = 67 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 104 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-jmwind-weawr",
@@ -3354,8 +3400,8 @@
       "status": "probation",
       "first_seen": "2026-09-12",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -3378,8 +3424,8 @@
       "status": "listed",
       "first_seen": "2026-09-12",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -3633,16 +3679,16 @@
       "status": "listed",
       "first_seen": "2026-09-14",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 93,
+        "stars": 98,
         "license": "MIT",
         "last_push": "2026-11-22",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3656,16 +3702,16 @@
       "status": "listed",
       "first_seen": "2026-09-14",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 129,
+        "stars": 133,
         "license": "MIT",
         "last_push": "2026-10-05",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3699,11 +3745,11 @@
       "url": "https://productiongrade.substack.com/p/set-up-herdr-for-serious-development",
       "title": "Set up Herdr for serious development work",
       "section": "Articles",
-      "status": "probation",
+      "status": "listed",
       "first_seen": "2026-09-14",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -3715,8 +3761,8 @@
         "published": "2026-09-09"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Warwick McIntosh (Production Grade newsletter), 2026-09-09, checked against Herdr 0.8.2 with an accompanying video. First-hand: a real starter config.toml (sidebar rows, priority sort, toast delivery), a reviewer/implementer exchange between Claude Code and Codex driven through `herdr agent prompt --wait` and `agent read`, with what actually happened in it (a wait timing out while Claude was still working, and why resubmitting would have duplicated the request). Named limits: a timeout ends the wait, not the agent; restored layout is not a surviving process; pane-history replay can retain secrets; worktrees do not isolate ports or databases. Tutorial-shaped, so check at sighting 3 that it still reads as an account rather than a docs restatement, and that the 0.8.2 commands survived 0.9. | 2026-09-22: Sighting 2 of 3 (8 days after first sight). Earliest listing: the first audit on or after 2026-10-05. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-14, 14 days ago, under the three-week floor; earliest listing 2026-10-05. | 2026-10-05: URL unreachable from sandbox (connection refused / Algolia blocked); UNKNOWN result, not a strike. Stays at sighting 2. Sighting 3 verified 2026-10-25 (previously blocked, now HTTP 200). Deferred: Articles at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Warwick McIntosh (Production Grade newsletter), 2026-09-09: a checked starter configuration, useful features with verified plugin picks, and conventions for teams. Sighting 3 of 3, listed; coles.codes/herding-agents retired to make room."
     },
     {
       "id": "tarikrazine-com-blog-herdr-cli-coding-agents",
@@ -3867,16 +3913,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 1182,
+        "stars": 1196,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -3890,16 +3936,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 2378,
+        "stars": 2404,
         "license": "Apache-2.0",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -3913,16 +3959,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 284,
+        "stars": 296,
         "license": "MIT",
         "last_push": "2026-11-17",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3936,16 +3982,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 125,
+        "stars": 133,
         "license": "MIT",
         "last_push": "2026-10-29",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3959,16 +4005,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 207,
+        "stars": 212,
         "license": "MIT",
         "last_push": "2026-11-05",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3982,8 +4028,8 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -3991,7 +4037,7 @@
         "license": "MIT",
         "last_push": "2026-11-11",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4005,16 +4051,16 @@
       "status": "probation",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 85,
+        "stars": 86,
         "license": "MIT",
         "last_push": "2026-11-18",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4025,23 +4071,23 @@
       "url": "https://github.com/miiraheart/herdr-beads",
       "title": "herdr-beads",
       "section": "Extras",
-      "status": "listed",
+      "status": "retired",
       "first_seen": "2026-09-22",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 43,
+        "stars": 44,
         "license": "MIT",
         "last_push": "2026-10-08",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Sighting 1 of 3. A beads (`bd`) task board for Herdr: List, Table, and Kanban views over your bd issues, docked as a sidebar or floating as a popup; edits go straight to `bd`. Herdr-specific (no tmux mentions). Overlaps smarzban/tsk as a task board; different backing store. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). Sighting 3 verified 2026-10-25. Deferred: Extras at cap (8/8) after admitting smarzban/tsk. herdr-beads (39 stars) is weaker than the weakest remaining incumbent (dmmulroy-ts-sdk at 51 stars); retire-replace not justified."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. A beads (`bd`) task board for Herdr: List, Table, and Kanban views over your bd issues, docked as a sidebar or floating as a popup; edits go straight to `bd`. Herdr-specific (no tmux mentions). Overlaps smarzban/tsk as a task board; different backing store. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). Sighting 3 verified 2026-10-25. Deferred: Extras at cap (8/8) after admitting smarzban/tsk. herdr-beads (39 stars) is weaker than the weakest remaining incumbent (dmmulroy-ts-sdk at 51 stars); retire-replace not justified. Retired 2026-12-01: replaced by osolmaz/pi-workflows (369★, Extras) at 8× stars; herdr-beads at 44★ is a niche bd issue tracker, pi-workflows is a workflow engine used widely."
     },
     {
       "id": "github-com-plannotator-herdr-plannotator",
@@ -4051,20 +4097,20 @@
       "status": "candidate",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-25",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
-        "stars": 29,
+        "stars": 31,
         "license": "MIT",
         "last_push": "2026-07-29",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Opens Plannotator's review page in a Herdr Browser pane; requires the listed ogulcancelik/herdr-browser. Same org as plannotator/herdr-annotate (listed this run). Last push 2026-07-29: crosses the 60-day liveness bar on 2026-09-27 unless pushed, so it will likely reset at the next audit. | 2026-09-28: Held at sighting 1: last push 2026-07-29, 61 days, past the 60-day liveness bar. Not advanced; a fresh push lets it continue. | 2026-10-05: Still past the 60-day liveness bar; stays at sighting 1. 2026-10-25: push still 2026-07-29 (88 days). Still past the 60-day liveness bar. Stays at sighting 1. | 2026-11-16: still stale (push 2026-07-29 = 110 days). Cannot advance."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Opens Plannotator's review page in a Herdr Browser pane; requires the listed ogulcancelik/herdr-browser. Same org as plannotator/herdr-annotate (listed this run). Last push 2026-07-29: crosses the 60-day liveness bar on 2026-09-27 unless pushed, so it will likely reset at the next audit. | 2026-09-28: Held at sighting 1: last push 2026-07-29, 61 days, past the 60-day liveness bar. Not advanced; a fresh push lets it continue. | 2026-10-05: Still past the 60-day liveness bar; stays at sighting 1. 2026-10-25: push still 2026-07-29 (88 days). Still past the 60-day liveness bar. Stays at sighting 1. | 2026-11-16: still stale (push 2026-07-29 = 110 days). Cannot advance. Strike 1: stale: 125 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-AndrewJacop-pi-herdr",
@@ -4074,20 +4120,20 @@
       "status": "probation",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-23",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
-        "stars": 39,
+        "stars": 40,
         "license": "MIT",
         "last_push": "2026-09-27",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3, exactly at the 25-star bar. Pi extension that turns Pi into an orchestrator over visible agent panes in Herdr: spawn pi, claude, codex, or opencode with a task, steer it, wait, and harvest the reply. Pi package, not a manifest plugin; no herdr-plugin topic, found by the name/description sweep. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3, exactly at the 25-star bar. Pi extension that turns Pi into an orchestrator over visible agent panes in Herdr: spawn pi, claude, codex, or opencode with a task, steer it, wait, and harvest the reply. Pi package, not a manifest plugin; no herdr-plugin topic, found by the name/description sweep. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired. Strike 1: stale: 65 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-natori-hrj-herdr-lazy",
@@ -4097,16 +4143,16 @@
       "status": "probation",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 28,
+        "stars": 30,
         "license": "MIT",
-        "last_push": "2026-11-12",
+        "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4212,8 +4258,8 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4236,8 +4282,8 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4257,11 +4303,11 @@
       "url": "https://coles.codes/posts/herding-agents-with-herdr/",
       "title": "Herding parallel agents on a remote box with herdr",
       "section": "Articles",
-      "status": "listed",
+      "status": "retired",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4273,8 +4319,8 @@
         "published": "2026-06-10"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Matt Coles, 2026-06-10 (updated 2026-08-02): running parallel agents on a remote Ubuntu box with Herdr 0.7.3, with setup commands (`herdr integration install`), keybindings including a herdr-reviewr binding, and named cautions (pre-1.0, where logs live). Same author as the herdr-vs-cmux comparison; at sighting 3 list at most one of the two unless they clearly serve different readers. Written against 0.7.3, so any entry must say so, as the andrew.ooo entry does for v0.4.0. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). | 2026-10-05: URL unreachable from sandbox; UNKNOWN result, not a strike. Stays at sighting 2."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Matt Coles, 2026-06-10 (updated 2026-08-02): running parallel agents on a remote Ubuntu box with Herdr 0.7.3, with setup commands (`herdr integration install`), keybindings including a herdr-reviewr binding, and named cautions (pre-1.0, where logs live). Same author as the herdr-vs-cmux comparison; at sighting 3 list at most one of the two unless they clearly serve different readers. Written against 0.7.3, so any entry must say so, as the andrew.ooo entry does for v0.4.0. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). | 2026-10-05: URL unreachable from sandbox; UNKNOWN result, not a strike. Stays at sighting 2. Retired 2026-12-01: oldest article in the list (2026-06-10, Herdr 0.7.3); SSH-focused setup that is now covered better by more recent first-hand accounts; replaced by productiongrade.substack.com."
     },
     {
       "id": "dev-classmethod-jp-articles-herdr-tmux-replacement",
@@ -4284,8 +4330,8 @@
       "status": "probation",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4500,16 +4546,16 @@
       "status": "listed",
       "first_seen": "2026-09-28",
       "listed_since": "2026-10-26",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 53,
         "license": "MIT",
-        "last_push": "2026-10-28",
+        "last_push": "2026-11-24",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4523,16 +4569,16 @@
       "status": "listed",
       "first_seen": "2026-09-28",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 241,
+        "stars": 247,
         "license": "Apache-2.0",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4546,8 +4592,8 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4555,7 +4601,7 @@
         "license": "MIT",
         "last_push": "2026-10-22",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4569,9 +4615,9 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-09",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
         "stars": 35,
@@ -4581,8 +4627,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Herdr plugin (root herdr-plugin.toml) that shows each Claude Code or Codex session's self-reported progress estimate and current activity in the Herdr sidebar; macOS, Herdr 0.9.0+, builds with Cargo on install. Flag for sighting 3: the README says installing needs 'access to the private repository', yet the repository is public — confirm it installs as documented. Same author as the candidate herdr-projects; overlaps herdr-lantern, herdr-agent-usage and herdr-radar. Created 2026-09-15. Found by the topic:herdr-plugin sweep. Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired. | 2026-11-16: 62 days since push 2026-09-15. Crosses 60-day liveness bar. Cannot be promoted even if Orchestration opens until it recovers."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Herdr plugin (root herdr-plugin.toml) that shows each Claude Code or Codex session's self-reported progress estimate and current activity in the Herdr sidebar; macOS, Herdr 0.9.0+, builds with Cargo on install. Flag for sighting 3: the README says installing needs 'access to the private repository', yet the repository is public — confirm it installs as documented. Same author as the candidate herdr-projects; overlaps herdr-lantern, herdr-agent-usage and herdr-radar. Created 2026-09-15. Found by the topic:herdr-plugin sweep. Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired. | 2026-11-16: 62 days since push 2026-09-15. Crosses 60-day liveness bar. Cannot be promoted even if Orchestration opens until it recovers. Strike 1: stale: 77 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-joeseesun-herdr-guide",
@@ -4680,12 +4726,12 @@
       "id": "github-com-yankewei-herdr-focus-notify",
       "url": "https://github.com/yankewei/herdr-focus-notify",
       "title": "herdr-focus-notify",
-      "section": null,
+      "section": "Orchestration and agent status",
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4693,7 +4739,7 @@
         "license": "MIT",
         "last_push": "2026-10-29",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -4707,8 +4753,8 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4731,8 +4777,8 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4755,8 +4801,8 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4776,11 +4822,11 @@
       "url": "https://farmdev.com/thoughts/2026/deep-agent-integration-with-herdr/",
       "title": "Deep agent integration with Herdr",
       "section": "Articles",
-      "status": "probation",
+      "status": "listed",
       "first_seen": "2026-09-28",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4792,8 +4838,8 @@
         "published": "2026-09-19"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. First-hand account with a demo video and the author's dotfiles (github.com/kumar303/dotfiles). Named limitation: any process running as the user can drive the Herdr socket, which breaks sandbox-exec isolation. No measurements. By Kumar McMillan. Sighting 3 verified 2026-10-25. Deferred: Articles at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Kumar McMillan: first-hand, with a demo video and the author's dotfiles. Covers deep socket-API integration of Herdr with custom agents. Sighting 3 of 3, listed; blog.debedb.com retired to make room."
     },
     {
       "id": "zenn-dev-genda-jp-articles-baton-retrospective-model-evolution",
@@ -4803,8 +4849,8 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4875,8 +4921,8 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4899,8 +4945,8 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5139,9 +5185,9 @@
       "status": "candidate",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-10-25",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 1,
       "evidence": {
         "stars": 45,
@@ -5151,8 +5197,8 @@
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-10-25",
-      "notes": "Liveness bar failed: last push 2026-08-10, 91 days. Stays candidate until a new push."
+      "last_change": "2026-12-01",
+      "notes": "Liveness bar failed: last push 2026-08-10, 91 days. Stays candidate until a new push. Strike 1: stale: 113 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-devswha-ovis",
@@ -5162,16 +5208,16 @@
       "status": "listed",
       "first_seen": "2026-10-05",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 2187,
+        "stars": 2282,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -5392,16 +5438,16 @@
       "status": "listed",
       "first_seen": "2026-10-25",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 33,
+        "stars": 34,
         "license": "MIT",
         "last_push": "2026-11-23",
         "kind": "github",
-        "method": "GitHub API 2026-11-23; herdr-plugin.toml verified"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5415,20 +5461,20 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-01",
       "last_ok": "2026-11-23",
-      "strikes": 0,
+      "strikes": 1,
       "sightings": 3,
       "evidence": {
-        "stars": 38,
+        "stars": 40,
         "license": "MIT",
         "last_push": "2026-09-26",
         "kind": "github",
         "method": "GitHub API 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Voice conversation with coding agents in Herdr panes via Grok, OpenAI, or Gemini; agents reply with real-time speech. Topics: herdr-plugin. Sighting 1 of 3. | 2026-11-16: sighting 2 of 3. Reached sighting 3 on 2026-11-23; blocked: Extras at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Voice conversation with coding agents in Herdr panes via Grok, OpenAI, or Gemini; agents reply with real-time speech. Topics: herdr-plugin. Sighting 1 of 3. | 2026-11-16: sighting 2 of 3. Reached sighting 3 on 2026-11-23; blocked: Extras at cap (8/8). Strike 1: stale: 66 days since last push (bar: 60d) (2026-12-01)."
     },
     {
       "id": "github-com-0xGosu-herdr-auto-pilot",
@@ -5438,16 +5484,16 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 31,
+        "stars": 32,
         "license": "MIT",
-        "last_push": "2026-11-20",
+        "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5461,16 +5507,16 @@
       "status": "listed",
       "first_seen": "2026-10-25",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 73,
+        "stars": 93,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23; herdr-plugin.toml verified"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5484,8 +5530,8 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5493,7 +5539,7 @@
         "license": "MIT",
         "last_push": "2026-11-12",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5507,16 +5553,16 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 33,
+        "stars": 34,
         "license": "MIT",
         "last_push": "2026-11-18",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5527,11 +5573,11 @@
       "url": "https://github.com/AVGVSTVS96/herdr-drovr",
       "title": "herdr-drovr",
       "section": "Navigation and layout",
-      "status": "listed",
+      "status": "retired",
       "first_seen": "2026-10-25",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5539,11 +5585,11 @@
         "license": "MIT",
         "last_push": "2026-10-10",
         "kind": "github",
-        "method": "GitHub API 2026-11-23; herdr-plugin.toml verified"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "fzf-powered pane and tab mover for Herdr. Topics: herdr, herdr-plugin. Sighting 1 of 3. | 2026-11-16: sighting 2 of 3. Listed 2026-11-23. Keyboard-driven pane and tab mover for Herdr."
+      "last_change": "2026-12-01",
+      "notes": "fzf-powered pane and tab mover for Herdr. Topics: herdr, herdr-plugin. Sighting 1 of 3. | 2026-11-16: sighting 2 of 3. Listed 2026-11-23. Keyboard-driven pane and tab mover for Herdr. Retired 2026-12-01: replaced by yuk1ty/herdr-spreader (145★, Navigation) at 5.6× more stars; herdr-drovr at 26★ cleared the bar but herdr-spreader is a substantially stronger entry."
     },
     {
       "id": "github-com-electric-dragon-80000v-pi-cowboy",
@@ -5553,16 +5599,16 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 67,
         "license": "MIT",
-        "last_push": "2026-11-20",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5596,23 +5642,23 @@
       "url": "https://github.com/JoseValencia125/agents-pixel-dungeon",
       "title": "agents-pixel-dungeon",
       "section": "Extras",
-      "status": "probation",
+      "status": "listed",
       "first_seen": "2026-10-25",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 50,
+        "stars": 51,
         "license": "MIT",
-        "last_push": "2026-11-20",
+        "last_push": "2026-11-24",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Native pixel-art dungeon for live Herdr coding agents; runs on macOS, Windows and Linux (Rust, egui). Topics: herdr. Sighting 1 of 3. | 2026-11-16: sighting 2 of 3. Reached sighting 3 on 2026-11-23; blocked: Extras at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Native pixel-art dungeon where each room is a live Herdr coding agent; watch agents explore rooms as they work. macOS, Windows and Linux. 51 stars; sighting 3 of 3, listed; herdr-floax retired to make room."
     },
     {
       "id": "github-com-BlackAngel242-MyTeam",
@@ -5622,8 +5668,8 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5631,7 +5677,7 @@
         "license": "MIT",
         "last_push": "2026-11-12",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5757,23 +5803,23 @@
       "url": "https://github.com/cobanov/herdrchat",
       "title": "herdrchat",
       "section": "Phone and mobile",
-      "status": "listed",
+      "status": "retired",
       "first_seen": "2026-10-26",
       "listed_since": "2026-11-16",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 79,
+        "stars": 86,
         "license": "Apache-2.0",
         "last_push": "2026-11-22",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-16: listed (sighting 3). Phone section 6→7.",
-      "notes": "Sighting 1 of 3. iPhone and iPad client for Herdr: turns Herdr workspaces into readable conversations, groups agents by who needs you, shows live terminal, supports prompt composer. Connected directly over SSH, no relay server or HerdrChat account. On the App Store (id6791874615). Herdr-specific: yes (SSH-based Herdr workspace client). Found in topic:herdr-plugin sweep 2026-10-26. Phone and mobile section. | 2026-11-16: listed — sighting 3 of 3. Control your herdr coding agents from your phone. iOS App Store."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. iPhone and iPad client for Herdr: turns Herdr workspaces into readable conversations, groups agents by who needs you, shows live terminal, supports prompt composer. Connected directly over SSH, no relay server or HerdrChat account. On the App Store (id6791874615). Herdr-specific: yes (SSH-based Herdr workspace client). Found in topic:herdr-plugin sweep 2026-10-26. Phone and mobile section. | 2026-11-16: listed — sighting 3 of 3. Control your herdr coding agents from your phone. iOS App Store. Retired 2026-12-01: replaced by h3nock/remux (548★, same section) which is 6× stronger and covers iOS specifically; herdrchat remains usable but the stronger entry is a clearer recommendation."
     },
     {
       "id": "github-com-klarluft-pitupitu",
@@ -5783,16 +5829,16 @@
       "status": "listed",
       "first_seen": "2026-10-26",
       "listed_since": "2026-11-16",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 207,
+        "stars": 202,
         "license": "Apache-2.0",
-        "last_push": "2026-11-19",
+        "last_push": "2026-11-27",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-16: listed (sighting 3). Phone section 7→8 (at cap).",
@@ -5829,16 +5875,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 3362,
+        "stars": 3747,
         "license": "Apache-2.0",
-        "last_push": "2026-11-22",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": true,
       "last_change": "2026-11-09",
@@ -5852,16 +5898,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 875,
+        "stars": 1020,
         "license": "Apache-2.0",
-        "last_push": "2026-11-22",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": true,
       "last_change": "2026-11-09",
@@ -5875,16 +5921,16 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 37,
+        "stars": 42,
         "license": "GPL-3.0",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5898,16 +5944,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 49,
+        "stars": 56,
         "license": "MIT",
         "last_push": "2026-11-21",
         "kind": "github",
-        "method": "GitHub API 2026-11-23; herdr-plugin.toml verified"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5921,16 +5967,16 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 42,
+        "stars": 46,
         "license": "MIT",
         "last_push": "2026-11-21",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5944,16 +5990,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 51,
+        "stars": 65,
         "license": "MIT",
-        "last_push": "2026-11-16",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23; herdr-plugin.toml verified"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5967,16 +6013,16 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 25,
+        "stars": 26,
         "license": "MIT",
         "last_push": "2026-10-18",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5987,11 +6033,11 @@
       "url": "https://github.com/stevenmichaelthomas/numbrone",
       "title": "numbrone",
       "section": "Orchestration and agent status",
-      "status": "probation",
+      "status": "listed",
       "first_seen": "2026-11-09",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5999,11 +6045,11 @@
         "license": "MIT",
         "last_push": "2026-11-17",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Orchestration: chief-of-staff routes requests to per-project managers, fanning out workers in parallel git worktrees inside Herdr. | 2026-11-16: sighting 2 of 3. Reached sighting 3 on 2026-11-23; blocked: Orchestration at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Orchestration: a chief-of-staff agent routes requests to per-project managers, fanning out to Claude Code, Codex, Cursor, or OpenCode agents in separate Herdr worktrees with shared state. 144 stars; sighting 3 of 3, listed; herdr-lantern retired to make room."
     },
     {
       "id": "github-com-FlorisKr-herdr-openspec",
@@ -6013,8 +6059,8 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -6022,7 +6068,7 @@
         "license": "MIT",
         "last_push": "2026-10-07",
         "kind": "github",
-        "method": "GitHub API 2026-11-23; herdr-plugin.toml verified"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -6036,16 +6082,16 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 258,
+        "stars": 276,
         "license": "NOASSERTION",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -6171,253 +6217,253 @@
       "url": "https://github.com/h3nock/remux",
       "title": "remux",
       "section": "Phone and mobile",
-      "status": "candidate",
+      "status": "listed",
       "first_seen": "2026-11-16",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 540,
+        "stars": 548,
         "license": "MIT",
-        "last_push": "2026-11-23",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Native iOS client for tmux and herdr, designed to feel natural on iPhone. Herdr-specific, no herdr-plugin.toml (native client, not a plugin). Phone section at cap (8/8) after cobanov+pitupitu listed this run."
+      "last_change": "2026-12-01",
+      "notes": "Native iOS client for Herdr: session list, pane content, reply, and push notifications in a native SwiftUI app. Sighting 3 of 3, listed; herdrchat retired to make room."
     },
     {
       "id": "github-com-furkankly-zoetrope",
       "url": "https://github.com/furkankly/zoetrope",
       "title": "zoetrope",
       "section": "Reviewing and reading code",
-      "status": "candidate",
+      "status": "listed",
       "first_seen": "2026-11-16",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 1198,
+        "stars": 1220,
         "license": "MIT",
         "last_push": "2026-11-03",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Watch a Claude Code or Codex session as a live flow graph — in terminal or browser. Herdr plugin at herdr-plugin/ (no manifest at root). Very high stars. Reviewing section (6 entries, room)."
+      "last_change": "2026-12-01",
+      "notes": "Watch a Claude Code or Codex session as a live flow graph in terminal or browser. Herdr plugin at the repo root (herdr-plugin.toml). 1,220 stars; sighting 3 of 3, listed."
     },
     {
       "id": "github-com-ntindle-herdr-resurrect",
       "url": "https://github.com/ntindle/herdr-resurrect",
       "title": "herdr-resurrect",
       "section": "Navigation and layout",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
         "stars": 44,
         "license": "MIT",
         "last_push": "2026-11-11",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. tmux-resurrect for herdr: snapshot workspaces, tabs, panes, cwd, running programs and agents, and restore them after a crash or reboot. Herdr-specific."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. tmux-resurrect for herdr: snapshot workspaces, tabs, panes, cwd, running programs and agents, and restore them after a crash or reboot. Herdr-specific. Sighting 3 of 3; promoted to probation (section at cap). (2026-12-01)"
     },
     {
       "id": "github-com-ericbust-namedrop",
       "url": "https://github.com/ericbust/namedrop",
       "title": "namedrop",
       "section": "Orchestration and agent status",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 44,
+        "stars": 48,
         "license": "MIT",
-        "last_push": "2026-11-18",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. @mentions for Codex, Claude Code, and your terminal — a Herdr plugin that lets agents in different panes work together. Herdr-specific. Orchestration at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. @mentions for Codex, Claude Code, and your terminal — a Herdr plugin that lets agents in different panes work together. Herdr-specific. Orchestration at cap (8/8). Sighting 3 of 3; promoted to probation (section at cap). (2026-12-01)"
     },
     {
       "id": "github-com-fivetaku-whosup",
       "url": "https://github.com/fivetaku/whosup",
       "title": "whosup",
       "section": "Orchestration and agent status",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
         "stars": 41,
         "license": "MIT",
-        "last_push": "2026-11-21",
+        "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. One board for every herdr session: what needs input, what finished, what is running — click to jump to that pane. Herdr-specific. Orchestration at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. One board for every herdr session: what needs input, what finished, what is running — click to jump to that pane. Herdr-specific. Orchestration at cap (8/8). Sighting 3 of 3; promoted to probation (section at cap). (2026-12-01)"
     },
     {
       "id": "github-com-quaresc-cockpit",
       "url": "https://github.com/quaresc/cockpit",
       "title": "cockpit",
       "section": "Orchestration and agent status",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 55,
+        "stars": 69,
         "license": "MIT",
-        "last_push": "2026-11-20",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. See every coding agent you are running and what it is working on: Claude Code, Codex and other Herdr agents, with ticket, PR, CI run, and deploy. Herdr-specific. No herdr-plugin.toml (uses herdr-layout). Orchestration at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. See every coding agent you are running and what it is working on: Claude Code, Codex and other Herdr agents, with ticket, PR, CI run, and deploy. Herdr-specific. No herdr-plugin.toml (uses herdr-layout). Orchestration at cap (8/8). Sighting 3 of 3; promoted to probation (section at cap). (2026-12-01)"
     },
     {
       "id": "github-com-munza-herdr-mods",
       "url": "https://github.com/munza/herdr-mods",
       "title": "herdr-mods",
       "section": "Navigation and layout",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
         "stars": 46,
         "license": "Apache-2.0",
-        "last_push": "2026-11-23",
+        "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Mods and a layout for directing agents in Herdr: Better Changes, Better Sidebar, Better Tabs, Branch PR, Branch Issue, Hands, Factory and Estro. Herdr-specific."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Mods and a layout for directing agents in Herdr: Better Changes, Better Sidebar, Better Tabs, Branch PR, Branch Issue, Hands, Factory and Estro. Herdr-specific. Sighting 3 of 3; promoted to probation (section at cap). (2026-12-01)"
     },
     {
       "id": "github-com-oborchers-proqi",
       "url": "https://github.com/oborchers/proqi",
       "title": "proqi",
       "section": "Extras",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
         "stars": 47,
         "license": "MIT",
         "last_push": "2026-10-25",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Terminal-native prompt composer for power users running multiple coding agents. Herdr plugin via herdr-plugin.toml. Extras at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Terminal-native prompt composer for power users running multiple coding agents. Herdr plugin via herdr-plugin.toml. Extras at cap (8/8). Sighting 3 of 3; promoted to probation (section at cap). (2026-12-01)"
     },
     {
       "id": "github-com-senna-lang-herdr-agent-usage",
       "url": "https://github.com/senna-lang/herdr-agent-usage",
       "title": "herdr-agent-usage (senna-lang)",
       "section": "Orchestration and agent status",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
         "stars": 69,
         "license": "MIT",
-        "last_push": "2026-11-21",
+        "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Context meters, quota tracking, and provider rate limits for agents running in Herdr. Similar purpose to listed levi-qiao/herdr-agent-usage (161★). Two plugins doing the same job — if both qualify, prefer the stronger incumbent or note differentiation. Orchestration at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Context meters, quota tracking, and provider rate limits for agents running in Herdr. Similar purpose to listed levi-qiao/herdr-agent-usage (161★). Two plugins doing the same job — if both qualify, prefer the stronger incumbent or note differentiation. Orchestration at cap (8/8). Sighting 3 of 3; promoted to probation (section at cap). (2026-12-01)"
     },
     {
       "id": "github-com-osolmaz-pi-workflows",
       "url": "https://github.com/osolmaz/pi-workflows",
       "title": "pi-workflows",
       "section": "Extras",
-      "status": "candidate",
+      "status": "listed",
       "first_seen": "2026-11-16",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 365,
+        "stars": 369,
         "license": "MIT",
         "last_push": "2026-10-08",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Workflow engine, JSON control-flow tool, and live terminal viewer for the pi coding agent, deployed as a Herdr plugin. Same author as osolmaz/ghzinga (probation). herdr-plugin.toml present. Verify herdr-specificity at sighting 2. Extras at cap (8/8)."
+      "last_change": "2026-12-01",
+      "notes": "Workflow engine, JSON control-flow tool, and live terminal viewer for the pi coding agent, deployed as a Herdr plugin. 369 stars; sighting 3 of 3, listed; herdr-beads retired to make room."
     },
     {
       "id": "github-com-MattJColes-herdr-web-browser",
       "url": "https://github.com/MattJColes/herdr-web-browser",
       "title": "herdr-web-browser",
       "section": "Browsers and viewers",
-      "status": "candidate",
+      "status": "listed",
       "first_seen": "2026-11-16",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 39,
+        "stars": 50,
         "license": "MIT",
-        "last_push": "2026-11-22",
+        "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. A web browser beside your coding agent: previews, page debugging and Chrome logins, built into Herdr. Herdr-specific. Browser section (3 entries, room)."
+      "last_change": "2026-12-01",
+      "notes": "A web browser beside your coding agent: previews, page debugging and Chrome logins, built directly into Herdr. Sighting 3 of 3, listed."
     },
     {
       "id": "github-com-alexei-led-ccgram",
@@ -6838,34 +6884,34 @@
       "url": "https://github.com/SaifHarding/herdr-cloudflare",
       "title": "herdr-cloudflare",
       "section": "Extras",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-11-23",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
-      "sightings": 1,
+      "sightings": 2,
       "evidence": {
-        "stars": 35,
+        "stars": 36,
         "license": "MIT",
         "last_push": "2026-11-05",
         "kind": "github",
-        "method": "GitHub API 2026-11-23; herdr-plugin.toml present at root"
+        "method": "GitHub API 2026-12-01"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 of 3. Cloudflare Pages and Workers build status for Herdr: live dashboard pane, sidebar status, and deploy failure notifications. 35★, MIT, push 2026-11-05 (18 days). herdr-plugin.toml confirmed."
+      "last_change": "2026-12-01",
+      "notes": "Sighting 1 of 3. Cloudflare Pages and Workers build status for Herdr: live dashboard pane, sidebar status, and deploy failure notifications. 35★, MIT, push 2026-11-05 (18 days). herdr-plugin.toml confirmed. Sighting 2 of 3; promoted to probation. (2026-12-01)"
     },
     {
       "id": "news-ycombinator-com-item?id=50298436",
       "url": "https://news.ycombinator.com/item?id=50298436",
       "title": "Herdr desktop app — HN thread",
       "section": "Discussion",
-      "status": "probation",
+      "status": "listed",
       "first_seen": "2026-10-30",
-      "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "listed_since": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -6876,8 +6922,8 @@
         "method": "HN thread 2026-10-30 (367 upvotes); HTTP 200 confirmed 2026-11-23"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Sighting 1 established 2026-10-30 (trending item cite); sighting 2 documented in 2026-11-16 audit notes (not added to sources.json); sighting 3 this run (2026-11-23), HTTP 200 confirmed. Herdr native desktop app launch thread, 367 HN points. Discussion section has room (4/8). Probation pending human confirmation of listing — sandbox cannot render page content."
+      "last_change": "2026-12-01",
+      "notes": "The HN thread for the native desktop app release (October 2026): 367 upvotes, discussion on bundling herdr-core and the relationship to the open terminal runtime. Sighting 3 of 3, listed."
     },
     {
       "id": "github-com-sisyphuslabs-doriterm",
@@ -6901,6 +6947,52 @@
       "exempt_from_probation": false,
       "last_change": null,
       "notes": "Rejected 2026-11-23: Self-hosted terminal app linking devices through E2E encrypted mesh (browser tab, phone, desktop app). Mentions Herdr in topics but is a standalone terminal manager that supports Herdr among others — not Herdr-specific. 54★, AGPL-3.0."
+    },
+    {
+      "id": "github-com-kccarlos-herdr-sheepdog",
+      "url": "https://github.com/kccarlos/herdr-sheepdog",
+      "title": "herdr-sheepdog",
+      "section": "Phone and mobile",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "listed_since": null,
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
+      "strikes": 0,
+      "sightings": 1,
+      "evidence": {
+        "stars": 26,
+        "license": "MIT",
+        "last_push": "2026-12-01",
+        "kind": "github",
+        "method": "GitHub API 2026-12-01; herdr-plugin.toml at root verified"
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Sighting 1 of 3. Voice-first agent harness for Herdr: manage Herdr agents hands-free with real-time speech-to-speech; iPhone app included. herdr-plugin.toml at root."
+    },
+    {
+      "id": "github-com-ChmaraX-herdr-chat",
+      "url": "https://github.com/ChmaraX/herdr-chat",
+      "title": "herdr-chat",
+      "section": "Orchestration and agent status",
+      "status": "candidate",
+      "first_seen": "2026-12-01",
+      "listed_since": null,
+      "last_verified": "2026-12-01",
+      "last_ok": "2026-12-01",
+      "strikes": 0,
+      "sightings": 1,
+      "evidence": {
+        "stars": 37,
+        "license": "MIT",
+        "last_push": "2026-12-01",
+        "kind": "github",
+        "method": "GitHub API 2026-12-01; herdr-mod, no herdr-plugin.toml at root"
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Sighting 1 of 3. Native chat interface for Pi, Claude Code and Codex agents running in Herdr. herdr-mod (no manifest), Herdr-specific. Same author as herdr-nvim and herdr-gitview."
     }
   ],
   "trending_policy": "Trending items are exempt from the probation rule and are NOT sources: they are dated, sourced news items dropped after ~8 weeks or when superseded. A trending item never graduates into `sources` automatically — an entry must clear the normal bar on its own.",
@@ -6926,22 +7018,23 @@
       ]
     },
     {
-      "date": "2026-11-23",
-      "kind": "growth",
-      "expires": "2027-01-18",
-      "text": "52,409 stars on 2026-11-23, up from 51,263 on 2026-11-16 (1,146 in 7 days); the plugin marketplace holds 2,140+ repositories; 103 clear this list's 25-star bar, up from 101.",
-      "sources": [
-        "https://github.com/herdrdev/herdr",
-        "https://herdr.dev/tui/plugins/"
-      ]
-    },
-    {
       "date": "2026-09-29",
       "kind": "breaking",
       "expires": "2026-12-08",
       "text": "v0.9.2 removes the Herdr-specific pane graphics API: pane.graphics.info, set, clear, and stream now return unknown_method; plugins that display images must switch to standard Kitty graphics protocol.",
       "sources": [
         "https://github.com/herdrdev/herdr/releases/tag/v0.9.2"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "growth",
+      "expires": "2027-01-26",
+      "text": "53,819 stars on 2026-12-01, up from 52,409 on 2026-11-23 (1,410 in 8 days). The plugin marketplace holds 2,279 repositories; 105 clear this list's 25-star bar, up from 103. herdr-core crossed 1,000 stars (now 1,020).",
+      "sources": [
+        "https://github.com/herdrdev/herdr",
+        "https://github.com/herdrdev/herdr-core",
+        "https://herdr.dev/tui/plugins/"
       ]
     }
   ]
