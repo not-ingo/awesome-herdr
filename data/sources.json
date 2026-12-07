@@ -819,6 +819,53 @@
         "plannotator/herdr-plannotator — strike 1, 125d stale",
         "ykushch/notchagent — strike 1, 113d stale"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "verified": 82,
+      "unverified": [
+        "timtech4u-medium-com-the-machine-can-live-anywhere-herdr-is-how-you-sit-down-at-it-1f1c443",
+        "medium-com-haberlah-from-ide-to-cli-to-meta-harness-ab63ba3144ae",
+        "codeberg.org (rate-limited 429)"
+      ],
+      "searched": "marketplace (107 ≥25 stars from topic:herdr-plugin, 2307 total; topic:herdr also searched), GitLab (2 results, 0 stars — none qualify), Codeberg (rate-limited, unverified), Reddit (blocked 403), HN (no new threads confirmed), blog herdr.dev (last post 2026-09-08, no new content)",
+      "changes": "ovis MOVED to ovis-sh/ovis; herdr-openspec moved to probation (Phase 5: 61d stale); herdr-sheepdog and herdr-chat advanced to probation (sighting 2); SaifHarding/herdr-cloudflare reached sighting 3 (cap-blocked); 18 entries received strike 2",
+      "trending": "2 items expired and dropped (v0.9.4/v0.9.5 release, v0.9.2 breaking change — both expired 2026-12-08); growth item updated (54,543 stars, 2,307 marketplace repos, herdr-core 1,121, herdr-app 3,966)",
+      "probation": [
+        "github-com-JanTvrdik-herdr-command-palette — strike 2 of 3, 161d stale",
+        "github-com-NathanFlurry-herdr-plugin-jj-workspace — strike 2 of 3, 95d stale",
+        "github-com-nikok6-herdr-mirror — strike 2 of 3, 92d stale",
+        "github-com-ogulcancelik-herdr-browser — strike 2 of 3, 107d stale",
+        "github-com-cloudmanic-herdr-plus — strike 2 of 3, 94d stale",
+        "github-com-razajamil-herdr-plugin-workspace-manager — strike 2 of 3, 106d stale",
+        "github-com-madarco-agentbox-herdr-plugin — strike 2 of 3, 166d stale",
+        "github-com-fkiene-llmtrim-herdr — strike 2 of 3, 158d stale",
+        "github-com-rjyo-herdr-window-title-sync — strike 2 of 3, 164d stale",
+        "github-com-osolmaz-ghzinga — strike 2 of 3, 92d stale",
+        "github-com-Crokily-herdr-lazygit — strike 2 of 3, 84d stale",
+        "github-com-benkraus-herdr-mobile — strike 2 of 3, 98d stale",
+        "github-com-DanielOu1208-agentslate — strike 2 of 3, 118d stale",
+        "github-com-aemrebarut-herdr-dagr — strike 2 of 3, 106d stale",
+        "github-com-eliasstravik-herdr-agent-progress — strike 2 of 3, 83d stale",
+        "github-com-brogrammerMW-herdr-voice — strike 2 of 3, 72d stale",
+        "github-com-AndrewJacop-pi-herdr — strike 2 of 3, 71d stale",
+        "github-com-robbyrussell-herdr-ohmyzsh — strike 2 of 3, 89d stale",
+        "github-com-speardragon-herdr-yazi — strike 2 of 3, 110d stale"
+      ],
+      "candidates": [
+        "stefanoginella/herdr-powertools — sighting 1 of 3, 151 stars, Herdr desktop app mod collection",
+        "alexarthurs/herdr-notes — sighting 1 of 3, 25 stars, Herdr notes pane",
+        "GaganSD/coding-agent-toolkit — sighting 1 of 3, 104 stars, Pi+Herdr toolkit with herdr-insights dashboard",
+        "kccarlos/herdr-sheepdog — sighting 2 of 3, 27 stars",
+        "ChmaraX/herdr-chat — sighting 2 of 3, 46 stars",
+        "Unayung/herdr-watch — sighting 1 of 3 (stale 115d, waiting for push)",
+        "plannotator/herdr-plannotator — sighting 1 of 3 (stale 131d, waiting for push)",
+        "ykushch/notchagent — sighting 1 of 3 (stale 119d, waiting for push)",
+        "eugenioenko/ttt — previously rejected (not Herdr-specific); re-evaluated at 1,244 stars, rejection confirmed",
+        "strukto-ai/mirage — rejected (new this run): not Herdr-specific, multi-platform virtual terminal, 4,018 stars",
+        "vladar107/claudescope — rejected (new this run): not Herdr-specific, general agent session viewer, 26 stars",
+        "nwiizo/ccswarm — rejected (new this run): not Herdr-specific, YAML workflow runner for Claude Code/Codex"
+      ]
     }
   ],
   "sources": [
@@ -830,16 +877,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 53819,
+        "stars": 54543,
         "license": "Apache-2.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-05",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": true,
       "last_change": null,
@@ -956,16 +1003,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 1037,
+        "stars": 1053,
         "license": "MIT",
-        "last_push": "2026-11-28",
+        "last_push": "2026-12-05",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -979,16 +1026,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 727,
+        "stars": 731,
         "license": "MIT",
         "last_push": "2026-11-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1002,16 +1049,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 565,
+        "stars": 568,
         "license": "MIT",
         "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1025,16 +1072,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 190,
+        "stars": 192,
         "license": "MIT",
         "last_push": "2026-11-05",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1048,16 +1095,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 145,
+        "stars": 147,
         "license": "MIT",
         "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -1071,8 +1118,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1080,7 +1127,7 @@
         "license": "MIT",
         "last_push": "2026-10-26",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1094,20 +1141,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 47,
         "license": "MIT",
         "last_push": "2026-06-29",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. | 2026-08-29: fell below the bar — no push in 61 days (last push 2026-06-29), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (75 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (77 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (85 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (91 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (98 days since 2026-06-29); probation continues, no strike. Strike 1: stale: 155 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. | 2026-08-29: fell below the bar — no push in 61 days (last push 2026-06-29), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (75 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (77 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (85 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (91 days since 2026-06-29); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (98 days since 2026-06-29); probation continues, no strike. Strike 1: stale: 155 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 161 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-devashish2203-herdr-worktrunk",
@@ -1117,16 +1164,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 197,
+        "stars": 198,
         "license": "MIT",
         "last_push": "2026-11-13",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1140,20 +1187,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-26",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 48,
         "license": "MIT",
         "last_push": "2026-09-03",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Past 60-day liveness bar (67 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 89 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Past 60-day liveness bar (67 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 89 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 95 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-AltanS-collie",
@@ -1163,16 +1210,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 1734,
+        "stars": 1743,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-12: scope broadened — Collie now connects to one multiplexer per instance (Herdr, tmux, or zellij), added 2026-08-19 via its mux contract and zellij adapter and missed by the 2026-08-29 and 2026-09-08 audits. README states Herdr is the primary supported target in 1.0 and tmux/zellij are experimental. Still Herdr-specific; stays listed, not a strike.",
@@ -1186,16 +1233,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 457,
+        "stars": 458,
         "license": "NOASSERTION",
         "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1209,20 +1256,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-25",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 266,
         "license": "MIT",
         "last_push": "2026-09-06",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 86 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 86 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 92 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-0cv-herdr-mobile-relay",
@@ -1232,16 +1279,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 395,
+        "stars": 400,
         "license": "NOASSERTION",
-        "last_push": "2026-11-30",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1255,8 +1302,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1264,7 +1311,7 @@
         "license": "MIT",
         "last_push": "2026-11-02",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1278,8 +1325,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -1287,7 +1334,7 @@
         "license": "MIT",
         "last_push": "2026-11-11",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -1301,20 +1348,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
-        "stars": 363,
+        "stars": 364,
         "license": "MIT",
         "last_push": "2026-08-22",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. Moved to probation 2026-10-25: push 2026-08-22 = 64 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 101 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Seed entry: metadata verified (stars, license, activity) and the linked page read. Hands-on use not yet performed — first audit should confirm it works on the current release. Moved to probation 2026-10-25: push 2026-08-22 = 64 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 101 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 107 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-cloudmanic-herdr-plus",
@@ -1324,20 +1371,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-26",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 388,
         "license": "MIT",
         "last_push": "2026-09-04",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Past 60-day liveness bar (66 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 88 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Past 60-day liveness bar (66 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 88 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 94 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "joshfinnie-com-blog-switching-to-herdr",
@@ -1441,16 +1488,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 333,
+        "stars": 344,
         "license": "MIT",
-        "last_push": "2026-11-14",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1533,20 +1580,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 49,
         "license": "MIT",
         "last_push": "2026-08-23",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "From the marketplace sweep of all 25+ star repositories. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 100 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "From the marketplace sweep of all 25+ star repositories. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 100 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 106 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-fullerzz-herdr-plugin-sesh",
@@ -1556,16 +1603,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
         "stars": 53,
         "license": "MIT",
-        "last_push": "2026-11-30",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1579,16 +1626,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 1554,
+        "stars": 1557,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-08-29",
@@ -1602,20 +1649,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 36,
         "license": "MIT",
         "last_push": "2026-06-24",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 66 days (last push 2026-06-24), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (80 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (82 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (90 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (96 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (103 days since 2026-06-24); probation continues, no strike. Strike 1: stale: 160 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 66 days (last push 2026-06-24), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (80 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (82 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (90 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (96 days since 2026-06-24); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (103 days since 2026-06-24); probation continues, no strike. Strike 1: stale: 160 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 166 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-zenbu-labs-terminal-browser",
@@ -1625,16 +1672,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 5151,
+        "stars": 5243,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1648,20 +1695,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-26",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 89,
         "license": "MIT",
         "last_push": "2026-09-06",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 86 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Past 60-day liveness bar (64 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 86 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 92 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-iurysza-termscope",
@@ -1671,8 +1718,8 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
@@ -1680,7 +1727,7 @@
         "license": "MIT",
         "last_push": "2026-11-26",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1694,16 +1741,16 @@
       "status": "listed",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 333,
+        "stars": 339,
         "license": "MIT",
-        "last_push": "2026-11-30",
+        "last_push": "2026-12-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1717,20 +1764,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
         "stars": 62,
         "license": "MPL-2.0",
         "last_push": "2026-07-02",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-09-08: flagged as the weakest listed entry on 2026-08-29 and re-checked first this run, as planned; it has since crossed the liveness bar. | 2026-09-12: still past the 60-day liveness bar (72 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (74 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (82 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (88 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (95 days since 2026-07-02); probation continues, no strike. Strike 1: stale: 152 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-09-08: flagged as the weakest listed entry on 2026-08-29 and re-checked first this run, as planned; it has since crossed the liveness bar. | 2026-09-12: still past the 60-day liveness bar (72 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (74 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (82 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (88 days since 2026-07-02); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (95 days since 2026-07-02); probation continues, no strike. Strike 1: stale: 152 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 158 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-rjyo-herdr-window-title-sync",
@@ -1740,20 +1787,20 @@
       "status": "probation",
       "first_seen": "2026-08-12",
       "listed_since": "2026-08-12",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 1,
       "evidence": {
-        "stars": 39,
+        "stars": 40,
         "license": "MIT",
         "last_push": "2026-06-26",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 64 days (last push 2026-06-26), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (78 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (80 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (88 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (94 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (101 days since 2026-06-26); probation continues, no strike. Strike 1: stale: 158 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "From the marketplace sweep of all 25+ star repositories. | 2026-08-29: fell below the bar — no push in 64 days (last push 2026-06-26), over the 60-day liveness limit. Started probation per the CHANGED rule, not a strike; removed from the README this run. Re-verify next audit; a fresh push restores it to listed. | 2026-09-12: still past the 60-day liveness bar (78 days since last push); stays on probation, no strike. | 2026-09-14: still past the liveness bar (80 days since last push), repository healthy, no strike. Stays on probation, out of the README. | 2026-09-22: Still past the liveness bar (88 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-09-28: Still past the liveness bar (94 days since 2026-06-26); probation continues, no strike. The indefinite-probation policy question is still open for a human. | 2026-10-05: still past the liveness bar (101 days since 2026-06-26); probation continues, no strike. Strike 1: stale: 158 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 164 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-sh1ma-herdr-auto-title",
@@ -1855,16 +1902,16 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 152,
         "license": "MIT",
-        "last_push": "2026-11-22",
+        "last_push": "2026-12-02",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1878,7 +1925,7 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
@@ -1887,7 +1934,7 @@
         "license": "MIT",
         "last_push": "2026-10-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1901,20 +1948,20 @@
       "status": "probation",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-26",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 67,
         "license": "MIT",
         "last_push": "2026-08-31",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Past 60-day liveness bar (70 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 92 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Past 60-day liveness bar (70 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 92 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 98 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-DanielOu1208-agentslate",
@@ -1924,20 +1971,20 @@
       "status": "probation",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 28,
         "license": "MIT",
         "last_push": "2026-08-11",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 3 of 3, listed. iPhone remote keypad for supervising Herdr agents over Tailscale; requires Herdr 0.8.0+ for live control, ships an offline demo mode. Mac side installs via Homebrew. | 2026-09-14: Phase 5 weakest-entry review, second audit running: 30 stars, flat since 2026-08-29, last push 2026-08-11 (34 days). Still clears every bar, so no action; past the liveness bar from 2026-10-11 if nothing lands. Moved to probation 2026-10-25: push 2026-08-11 = 75 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 112 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 3 of 3, listed. iPhone remote keypad for supervising Herdr agents over Tailscale; requires Herdr 0.8.0+ for live control, ships an offline demo mode. Mac side installs via Homebrew. | 2026-09-14: Phase 5 weakest-entry review, second audit running: 30 stars, flat since 2026-08-29, last push 2026-08-11 (34 days). Still clears every bar, so no action; past the liveness bar from 2026-10-11 if nothing lands. Moved to probation 2026-10-25: push 2026-08-11 = 75 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 112 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 118 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-alexei-led-ccgram",
@@ -1970,16 +2017,16 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 208,
+        "stars": 209,
         "license": "MIT",
         "last_push": "2026-10-22",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -1993,8 +2040,8 @@
       "status": "probation",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2002,7 +2049,7 @@
         "license": "MIT",
         "last_push": "2026-11-19",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-10-25",
@@ -2319,8 +2366,8 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2328,7 +2375,7 @@
         "license": "MIT",
         "last_push": "2026-10-20",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2342,16 +2389,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 397,
+        "stars": 401,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2365,20 +2412,20 @@
       "status": "probation",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-09-14",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 48,
         "license": "MIT",
         "last_push": "2026-09-14",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 2 of 3. Runs lazygit in a Herdr sidebar pane with AI-generated commit messages. Exactly at the star bar — watch for it dropping below 25 before sighting 3. | 2026-09-12: re-verified off-cycle, sighting not advanced. 57 days since last push (2026-07-17): crosses the 60-day liveness bar on 2026-09-15 unless pushed, which would reset it to candidate. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-14: pushed today (2026-09-14) after 59 days, so the 2026-09-15 liveness crossing flagged last run no longer applies. 33 stars. | 2026-09-22: Sighting 3 of 3, listed (34 stars, MIT, pushed 2026-09-14). 24 days after first sight, 14 after the sighting-2 check. | 2026-11-16: probation — push 2026-09-14 is 63 days. Flagged at Nov 9 audit as crossing bar 2026-11-13 if no push. Strike 1: stale: 78 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 2 of 3. Runs lazygit in a Herdr sidebar pane with AI-generated commit messages. Exactly at the star bar — watch for it dropping below 25 before sighting 3. | 2026-09-12: re-verified off-cycle, sighting not advanced. 57 days since last push (2026-07-17): crosses the 60-day liveness bar on 2026-09-15 unless pushed, which would reset it to candidate. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-14: pushed today (2026-09-14) after 59 days, so the 2026-09-15 liveness crossing flagged last run no longer applies. 33 stars. | 2026-09-22: Sighting 3 of 3, listed (34 stars, MIT, pushed 2026-09-14). 24 days after first sight, 14 after the sighting-2 check. | 2026-11-16: probation — push 2026-09-14 is 63 days. Flagged at Nov 9 audit as crossing bar 2026-11-13 if no push. Strike 1: stale: 78 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 84 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-ImArtisann-zed-herdr",
@@ -2388,16 +2435,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 37,
+        "stars": 38,
         "license": "MIT",
         "last_push": "2026-10-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2411,8 +2458,8 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2420,7 +2467,7 @@
         "license": "MIT",
         "last_push": "2026-11-01",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2434,16 +2481,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 959,
+        "stars": 988,
         "license": "Apache-2.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2457,20 +2504,20 @@
       "status": "probation",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 157,
         "license": "Apache-2.0",
         "last_push": "2026-08-23",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 2 of 3. Renders an agent swarm as a live orchestration DAG — attempts, review gates, evidence — in a Herdr split pane. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-22: Sighting 3 of 3, listed (85 stars, Apache-2.0, pushed 2026-08-23). Filed under 'Orchestration and agent status' rather than 'Extras' — see the audit's Extras split decision. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 100 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 2 of 3. Renders an agent swarm as a live orchestration DAG — attempts, review gates, evidence — in a Herdr split pane. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified at the scheduled weekly run, sighting not advanced: 6 days after its sighting-2 check on 2026-09-08 and 16 days after first sight, short of both the weekly interval and the three-week floor. This cohort meets the floor on 2026-09-19. | 2026-09-22: Sighting 3 of 3, listed (85 stars, Apache-2.0, pushed 2026-08-23). Filed under 'Orchestration and agent status' rather than 'Extras' — see the audit's Extras split decision. Moved to probation 2026-10-25: push 2026-08-23 = 63 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 100 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 106 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-aigorahub-herdr-lantern",
@@ -2503,16 +2550,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 226,
+        "stars": 228,
         "license": "MIT",
         "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2526,16 +2573,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 167,
+        "stars": 169,
         "license": "MIT",
         "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -2549,16 +2596,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 809,
+        "stars": 822,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2572,16 +2619,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 328,
         "license": "MIT",
-        "last_push": "2026-11-30",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-14: repository renamed powerfooI/herdr-studio -> powerfooI/roamgate (HTTP 301 from the API and from github.com). URL, id, and title updated; not a strike.",
@@ -2595,16 +2642,16 @@
       "status": "listed",
       "first_seen": "2026-08-29",
       "listed_since": "2026-09-22",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 2295,
+        "stars": 2315,
         "license": "MIT",
-        "last_push": "2026-11-24",
+        "last_push": "2026-12-05",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2641,16 +2688,16 @@
       "status": "probation",
       "first_seen": "2026-09-12",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 797,
+        "stars": 796,
         "license": "NOASSERTION",
         "last_push": "2026-11-13",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-12: license appeared (PolyForm Noncommercial 1.0.0, 2026-09-10). Re-promoted from rejected to candidate, sighting 1 of 3.",
@@ -2848,16 +2895,16 @@
       "status": "listed",
       "first_seen": "2026-08-17",
       "listed_since": "2026-09-08",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 161,
+        "stars": 164,
         "license": "AGPL-3.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-09-08: repository renamed KaminariOS/whip -> kosumic/whip (HTTP 301). URL updated; not a strike.",
@@ -2871,16 +2918,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 308,
+        "stars": 313,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2894,8 +2941,8 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2903,7 +2950,7 @@
         "license": "MIT",
         "last_push": "2026-10-28",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2963,8 +3010,8 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2972,7 +3019,7 @@
         "license": "MIT",
         "last_push": "2026-11-16",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -2986,8 +3033,8 @@
       "status": "probation",
       "first_seen": "2026-09-08",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -2995,7 +3042,7 @@
         "license": "MIT",
         "last_push": "2026-10-11",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3009,7 +3056,7 @@
       "status": "candidate",
       "first_seen": "2026-09-08",
       "listed_since": null,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-25",
       "strikes": 1,
       "sightings": 1,
@@ -3022,7 +3069,7 @@
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 1 of 3. Agent status from Herdr on an Apple Watch. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified, still qualifies; sighting not advanced: 6 days after first sight, short of a weekly interval. Advances to sighting 2 at the first audit on or after 2026-09-15. | 2026-09-22: Sighting 2 of 3 (14 days after first sight). 28 stars, MIT, pushed 2026-08-14. Earliest listing: the first audit on or after 2026-09-29. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-08, 20 days ago, under the three-week floor; earliest listing 2026-09-29. | 2026-10-05: Still qualifies (sighting 3, 27 days since first seen 2026-09-08, 29 stars, 52 days since push). Extras section reached 8 entries (soft cap) at this run's listings; deferred — will list at next audit when section opens up or if an incumbent exits. Sighting count advanced to 3 to reflect that it has now been verified three times. Reset to candidate 2026-10-25: push 2026-08-14 = 72 days past the 60-day liveness bar. Per Phase 3: a candidate that stops qualifying resets to candidate. Sightings reset to 1. | 2026-11-16: still stale (push 2026-08-14 = 94 days). Cannot advance. Strike 1: stale: 109 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 1 of 3. Agent status from Herdr on an Apple Watch. | 2026-09-12: re-verified off-cycle (4 days after the 2026-09-08 audit), still qualifies; sighting deliberately not advanced. | 2026-09-14: re-verified, still qualifies; sighting not advanced: 6 days after first sight, short of a weekly interval. Advances to sighting 2 at the first audit on or after 2026-09-15. | 2026-09-22: Sighting 2 of 3 (14 days after first sight). 28 stars, MIT, pushed 2026-08-14. Earliest listing: the first audit on or after 2026-09-29. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-08, 20 days ago, under the three-week floor; earliest listing 2026-09-29. | 2026-10-05: Still qualifies (sighting 3, 27 days since first seen 2026-09-08, 29 stars, 52 days since push). Extras section reached 8 entries (soft cap) at this run's listings; deferred — will list at next audit when section opens up or if an incumbent exits. Sighting count advanced to 3 to reflect that it has now been verified three times. Reset to candidate 2026-10-25: push 2026-08-14 = 72 days past the 60-day liveness bar. Per Phase 3: a candidate that stops qualifying resets to candidate. Sightings reset to 1. | 2026-11-16: still stale (push 2026-08-14 = 94 days). Cannot advance. Strike 1: stale: 109 days since last push (bar: 60d) (2026-12-01). | 2026-12-07: still past liveness bar (115 days since last push). Stays candidate."
     },
     {
       "id": "github-com-speardragon-herdr-plugin-manager",
@@ -3032,16 +3079,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 90,
+        "stars": 91,
         "license": "MIT",
         "last_push": "2026-10-19",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3055,8 +3102,8 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -3064,7 +3111,7 @@
         "license": "MIT",
         "last_push": "2026-11-29",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3101,16 +3148,16 @@
       "status": "listed",
       "first_seen": "2026-09-08",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 187,
         "license": "Apache-2.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3262,20 +3309,20 @@
       "status": "probation",
       "first_seen": "2026-09-12",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-26",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 87,
         "license": "MIT",
         "last_push": "2026-09-09",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Past 60-day liveness bar (61 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 83 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Past 60-day liveness bar (61 days since last push). CHANGED to probation; not a strike. Strike 1: stale: 83 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 89 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-speardragon-herdr-yazi",
@@ -3285,20 +3332,20 @@
       "status": "probation",
       "first_seen": "2026-09-12",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 36,
         "license": "MIT",
         "last_push": "2026-08-19",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 1 of 3. Thin wrapper opening Yazi in a Herdr split or tab at the triggering pane's directory. Exactly at the 25-star bar. Same author as the candidate speardragon/herdr-plugin-manager. Overlaps the listed herdr-file-viewer and herdr-sidebar only loosely (it is Yazi itself, not a reimplementation). | 2026-09-14: re-verified 2 days after first sight, still qualifies; sighting not advanced. | 2026-09-22: Sighting 2 of 3 (10 days after first sight). 28 stars, MIT, pushed 2026-08-19. Earliest listing: the first audit on or after 2026-10-03. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-12, 16 days ago, under the three-week floor; earliest listing 2026-10-03. | 2026-10-05: Listed at sighting 3 (23 days). Thin Herdr plugin that opens the Yazi file manager inside a Herdr pane, using the pane's current directory from Herdr's context. Moved to probation 2026-10-25: push 2026-08-19 = 67 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 104 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 1 of 3. Thin wrapper opening Yazi in a Herdr split or tab at the triggering pane's directory. Exactly at the 25-star bar. Same author as the candidate speardragon/herdr-plugin-manager. Overlaps the listed herdr-file-viewer and herdr-sidebar only loosely (it is Yazi itself, not a reimplementation). | 2026-09-14: re-verified 2 days after first sight, still qualifies; sighting not advanced. | 2026-09-22: Sighting 2 of 3 (10 days after first sight). 28 stars, MIT, pushed 2026-08-19. Earliest listing: the first audit on or after 2026-10-03. | 2026-09-28: Re-verified, still qualifies. Held at sighting 2: first seen 2026-09-12, 16 days ago, under the three-week floor; earliest listing 2026-10-03. | 2026-10-05: Listed at sighting 3 (23 days). Thin Herdr plugin that opens the Yazi file manager inside a Herdr pane, using the pane's current directory from Herdr's context. Moved to probation 2026-10-25: push 2026-08-19 = 67 days past the 60-day liveness bar. Not a strike; liveness failure starts probation, not removal. Strike 1: stale: 104 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 110 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-jmwind-weawr",
@@ -3679,16 +3726,16 @@
       "status": "listed",
       "first_seen": "2026-09-14",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 98,
         "license": "MIT",
-        "last_push": "2026-11-22",
+        "last_push": "2026-12-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3702,7 +3749,7 @@
       "status": "listed",
       "first_seen": "2026-09-14",
       "listed_since": "2026-10-05",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
@@ -3711,7 +3758,7 @@
         "license": "MIT",
         "last_push": "2026-10-05",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3913,16 +3960,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 1196,
+        "stars": 1200,
         "license": "MIT",
-        "last_push": "2026-11-30",
+        "last_push": "2026-12-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -3936,16 +3983,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 2404,
+        "stars": 2415,
         "license": "Apache-2.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -3959,16 +4006,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 296,
+        "stars": 305,
         "license": "MIT",
         "last_push": "2026-11-17",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -3982,8 +4029,8 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -3991,7 +4038,7 @@
         "license": "MIT",
         "last_push": "2026-10-29",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4005,16 +4052,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 212,
+        "stars": 213,
         "license": "MIT",
         "last_push": "2026-11-05",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4028,16 +4075,16 @@
       "status": "listed",
       "first_seen": "2026-09-22",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 124,
+        "stars": 125,
         "license": "MIT",
         "last_push": "2026-11-11",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4051,8 +4098,8 @@
       "status": "probation",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4060,7 +4107,7 @@
         "license": "MIT",
         "last_push": "2026-11-18",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4097,7 +4144,7 @@
       "status": "candidate",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-25",
       "strikes": 1,
       "sightings": 1,
@@ -4110,7 +4157,7 @@
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 1 of 3. Opens Plannotator's review page in a Herdr Browser pane; requires the listed ogulcancelik/herdr-browser. Same org as plannotator/herdr-annotate (listed this run). Last push 2026-07-29: crosses the 60-day liveness bar on 2026-09-27 unless pushed, so it will likely reset at the next audit. | 2026-09-28: Held at sighting 1: last push 2026-07-29, 61 days, past the 60-day liveness bar. Not advanced; a fresh push lets it continue. | 2026-10-05: Still past the 60-day liveness bar; stays at sighting 1. 2026-10-25: push still 2026-07-29 (88 days). Still past the 60-day liveness bar. Stays at sighting 1. | 2026-11-16: still stale (push 2026-07-29 = 110 days). Cannot advance. Strike 1: stale: 125 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 1 of 3. Opens Plannotator's review page in a Herdr Browser pane; requires the listed ogulcancelik/herdr-browser. Same org as plannotator/herdr-annotate (listed this run). Last push 2026-07-29: crosses the 60-day liveness bar on 2026-09-27 unless pushed, so it will likely reset at the next audit. | 2026-09-28: Held at sighting 1: last push 2026-07-29, 61 days, past the 60-day liveness bar. Not advanced; a fresh push lets it continue. | 2026-10-05: Still past the 60-day liveness bar; stays at sighting 1. 2026-10-25: push still 2026-07-29 (88 days). Still past the 60-day liveness bar. Stays at sighting 1. | 2026-11-16: still stale (push 2026-07-29 = 110 days). Cannot advance. Strike 1: stale: 125 days since last push (bar: 60d) (2026-12-01). | 2026-12-07: still past liveness bar (131 days since last push). Stays candidate."
     },
     {
       "id": "github-com-AndrewJacop-pi-herdr",
@@ -4120,20 +4167,20 @@
       "status": "probation",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-23",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 40,
         "license": "MIT",
         "last_push": "2026-09-27",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 1 of 3, exactly at the 25-star bar. Pi extension that turns Pi into an orchestrator over visible agent panes in Herdr: spawn pi, claude, codex, or opencode with a task, steer it, wait, and harvest the reply. Pi package, not a manifest plugin; no herdr-plugin topic, found by the name/description sweep. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired. Strike 1: stale: 65 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 1 of 3, exactly at the 25-star bar. Pi extension that turns Pi into an orchestrator over visible agent panes in Herdr: spawn pi, claude, codex, or opencode with a task, steer it, wait, and harvest the reply. Pi package, not a manifest plugin; no herdr-plugin topic, found by the name/description sweep. | 2026-09-28: Sighting 2 of 3: re-verified this run and still qualifies. Earliest listing 2026-10-13 (three-week floor). Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired. Strike 1: stale: 65 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 71 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-natori-hrj-herdr-lazy",
@@ -4143,16 +4190,16 @@
       "status": "probation",
       "first_seen": "2026-09-22",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 30,
+        "stars": 31,
         "license": "MIT",
         "last_push": "2026-11-28",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4546,16 +4593,16 @@
       "status": "listed",
       "first_seen": "2026-09-28",
       "listed_since": "2026-10-26",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 53,
+        "stars": 54,
         "license": "MIT",
-        "last_push": "2026-11-24",
+        "last_push": "2026-12-02",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4569,16 +4616,16 @@
       "status": "listed",
       "first_seen": "2026-09-28",
       "listed_since": "2026-10-25",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 247,
+        "stars": 252,
         "license": "Apache-2.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4592,16 +4639,16 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 81,
+        "stars": 82,
         "license": "MIT",
         "last_push": "2026-10-22",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -4615,20 +4662,20 @@
       "status": "probation",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-09",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 35,
         "license": "MIT",
         "last_push": "2026-09-15",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 1 of 3. Herdr plugin (root herdr-plugin.toml) that shows each Claude Code or Codex session's self-reported progress estimate and current activity in the Herdr sidebar; macOS, Herdr 0.9.0+, builds with Cargo on install. Flag for sighting 3: the README says installing needs 'access to the private repository', yet the repository is public — confirm it installs as documented. Same author as the candidate herdr-projects; overlaps herdr-lantern, herdr-agent-usage and herdr-radar. Created 2026-09-15. Found by the topic:herdr-plugin sweep. Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired. | 2026-11-16: 62 days since push 2026-09-15. Crosses 60-day liveness bar. Cannot be promoted even if Orchestration opens until it recovers. Strike 1: stale: 77 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Sighting 1 of 3. Herdr plugin (root herdr-plugin.toml) that shows each Claude Code or Codex session's self-reported progress estimate and current activity in the Herdr sidebar; macOS, Herdr 0.9.0+, builds with Cargo on install. Flag for sighting 3: the README says installing needs 'access to the private repository', yet the repository is public — confirm it installs as documented. Same author as the candidate herdr-projects; overlaps herdr-lantern, herdr-agent-usage and herdr-radar. Created 2026-09-15. Found by the topic:herdr-plugin sweep. Sighting 3 verified 2026-10-25. Deferred: Orchestration at cap (8/8). Lists next audit or when a weaker incumbent is retired. | 2026-11-16: 62 days since push 2026-09-15. Crosses 60-day liveness bar. Cannot be promoted even if Orchestration opens until it recovers. Strike 1: stale: 77 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 83 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-joeseesun-herdr-guide",
@@ -4730,8 +4777,8 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -4739,7 +4786,7 @@
         "license": "MIT",
         "last_push": "2026-10-29",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-09",
@@ -5185,7 +5232,7 @@
       "status": "candidate",
       "first_seen": "2026-09-28",
       "listed_since": null,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-10-25",
       "strikes": 1,
       "sightings": 1,
@@ -5198,30 +5245,30 @@
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Liveness bar failed: last push 2026-08-10, 91 days. Stays candidate until a new push. Strike 1: stale: 113 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Liveness bar failed: last push 2026-08-10, 91 days. Stays candidate until a new push. Strike 1: stale: 113 days since last push (bar: 60d) (2026-12-01). | 2026-12-07: still past liveness bar (119 days since last push). Stays candidate."
     },
     {
       "id": "github-com-devswha-ovis",
-      "url": "https://github.com/devswha/ovis",
+      "url": "https://github.com/ovis-sh/ovis",
       "title": "ovis",
       "section": "Remote access",
       "status": "listed",
       "first_seen": "2026-10-05",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 2282,
+        "stars": 2349,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07; confirmed transfer from devswha/ovis"
       },
       "exempt_from_probation": false,
-      "last_change": "2026-11-09",
-      "notes": "Dedicated browser and phone client for Herdr: chat view, live terminal, pane approvals, push alerts, worktree creation, file viewer. Herdr-specific (requires Herdr 0.9+). 462 stars, MIT, actively maintained. Potential overlap with kcosr/herdr-web and roamgate; replace-or-add decision deferred to sighting 3. Sighting 1 of 3. MOVED 2026-10-25: devswha/herdr-web-ui renamed to devswha/ovis (\"formerly herdr web UI\"). URL updated. Sighting advances to 2; star count 462→1474."
+      "last_change": "2026-12-07",
+      "notes": "Dedicated browser and phone client for Herdr: chat view, live terminal, pane approvals, push alerts, worktree creation, file viewer. Herdr-specific (requires Herdr 0.9+). 462 stars, MIT, actively maintained. Potential overlap with kcosr/herdr-web and roamgate; replace-or-add decision deferred to sighting 3. Sighting 1 of 3. MOVED 2026-10-25: devswha/herdr-web-ui renamed to devswha/ovis (\"formerly herdr web UI\"). URL updated. Sighting advances to 2; star count 462→1474. | 2026-12-07: Repository transferred from devswha/ovis to ovis-sh/ovis (MOVED, not a strike)."
     },
     {
       "id": "github-com-uwuclxdy-clauth",
@@ -5438,8 +5485,8 @@
       "status": "listed",
       "first_seen": "2026-10-25",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5447,7 +5494,7 @@
         "license": "MIT",
         "last_push": "2026-11-23",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5461,20 +5508,20 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-11-23",
-      "strikes": 1,
+      "strikes": 2,
       "sightings": 3,
       "evidence": {
         "stars": 40,
         "license": "MIT",
         "last_push": "2026-09-26",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Voice conversation with coding agents in Herdr panes via Grok, OpenAI, or Gemini; agents reply with real-time speech. Topics: herdr-plugin. Sighting 1 of 3. | 2026-11-16: sighting 2 of 3. Reached sighting 3 on 2026-11-23; blocked: Extras at cap (8/8). Strike 1: stale: 66 days since last push (bar: 60d) (2026-12-01)."
+      "notes": "Voice conversation with coding agents in Herdr panes via Grok, OpenAI, or Gemini; agents reply with real-time speech. Topics: herdr-plugin. Sighting 1 of 3. | 2026-11-16: sighting 2 of 3. Reached sighting 3 on 2026-11-23; blocked: Extras at cap (8/8). Strike 1: stale: 66 days since last push (bar: 60d) (2026-12-01). | Strike 2: stale: 72 days since last push (bar: 60d) (2026-12-07)."
     },
     {
       "id": "github-com-0xGosu-herdr-auto-pilot",
@@ -5484,8 +5531,8 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5493,7 +5540,7 @@
         "license": "MIT",
         "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5507,16 +5554,16 @@
       "status": "listed",
       "first_seen": "2026-10-25",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 93,
+        "stars": 105,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5530,16 +5577,16 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 29,
+        "stars": 30,
         "license": "MIT",
         "last_push": "2026-11-12",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5553,16 +5600,16 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 34,
+        "stars": 35,
         "license": "MIT",
         "last_push": "2026-11-18",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5599,8 +5646,8 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5608,7 +5655,7 @@
         "license": "MIT",
         "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5622,16 +5669,16 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-11-23",
-      "last_ok": "2026-11-23",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 66,
+        "stars": 82,
         "license": "MIT",
-        "last_push": "2026-11-21",
+        "last_push": "2026-12-05",
         "kind": "github",
-        "method": "GitHub API 2026-11-23"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5645,8 +5692,8 @@
       "status": "listed",
       "first_seen": "2026-10-25",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5654,7 +5701,7 @@
         "license": "MIT",
         "last_push": "2026-11-24",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -5668,8 +5715,8 @@
       "status": "probation",
       "first_seen": "2026-10-25",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5677,7 +5724,7 @@
         "license": "MIT",
         "last_push": "2026-11-12",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5829,16 +5876,16 @@
       "status": "listed",
       "first_seen": "2026-10-26",
       "listed_since": "2026-11-16",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
         "stars": 202,
         "license": "Apache-2.0",
-        "last_push": "2026-11-27",
+        "last_push": "2026-12-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-11-16: listed (sighting 3). Phone section 7→8 (at cap).",
@@ -5875,16 +5922,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 3747,
+        "stars": 3966,
         "license": "Apache-2.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-04",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": true,
       "last_change": "2026-11-09",
@@ -5898,16 +5945,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-09",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 1,
       "evidence": {
-        "stars": 1020,
+        "stars": 1121,
         "license": "Apache-2.0",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": true,
       "last_change": "2026-11-09",
@@ -5921,8 +5968,8 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5930,7 +5977,7 @@
         "license": "GPL-3.0",
         "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5944,8 +5991,8 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5953,7 +6000,7 @@
         "license": "MIT",
         "last_push": "2026-11-21",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5967,8 +6014,8 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -5976,7 +6023,7 @@
         "license": "MIT",
         "last_push": "2026-11-21",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -5990,16 +6037,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 65,
+        "stars": 72,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -6013,8 +6060,8 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -6022,7 +6069,7 @@
         "license": "MIT",
         "last_push": "2026-10-18",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -6036,16 +6083,16 @@
       "status": "listed",
       "first_seen": "2026-11-09",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 144,
+        "stars": 149,
         "license": "MIT",
         "last_push": "2026-11-17",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6056,23 +6103,23 @@
       "url": "https://github.com/FlorisKr/herdr-openspec",
       "title": "herdr-openspec",
       "section": "Reviewing and reading code",
-      "status": "listed",
+      "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": "2026-11-23",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-07",
       "last_ok": "2026-12-01",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 35,
+        "stars": 36,
         "license": "MIT",
         "last_push": "2026-10-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
-      "last_change": null,
-      "notes": "Herdr plugin: OpenSpec project status in sidebar, one-key access to tasks, proposal, design, specs. herdr-plugin.toml confirmed. | 2026-11-16: sighting 2 of 3. Listed 2026-11-23. OpenSpec project status in the sidebar and a change browser: tasks, proposals, design docs, and specs in a popup."
+      "last_change": "2026-12-07",
+      "notes": "Herdr plugin: OpenSpec project status in sidebar, one-key access to tasks, proposal, design, specs. herdr-plugin.toml confirmed. | 2026-11-16: sighting 2 of 3. Listed 2026-11-23. OpenSpec project status in the sidebar and a change browser: tasks, proposals, design docs, and specs in a popup. | Phase 5 2026-12-07: 61 days since last push (2026-10-07), just past the 60-day liveness bar. Weakest listed entry in Reviewing and reading code; would not be admitted today. Moved to probation."
     },
     {
       "id": "github-com-sisyphuslabs-dori-superagent",
@@ -6082,16 +6129,16 @@
       "status": "probation",
       "first_seen": "2026-11-09",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 276,
+        "stars": 285,
         "license": "NOASSERTION",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
@@ -6220,16 +6267,16 @@
       "status": "listed",
       "first_seen": "2026-11-16",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 548,
+        "stars": 552,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6243,16 +6290,16 @@
       "status": "listed",
       "first_seen": "2026-11-16",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 1220,
+        "stars": 1232,
         "license": "MIT",
         "last_push": "2026-11-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6266,8 +6313,8 @@
       "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -6275,7 +6322,7 @@
         "license": "MIT",
         "last_push": "2026-11-11",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6289,16 +6336,16 @@
       "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 48,
+        "stars": 57,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6312,16 +6359,16 @@
       "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 41,
+        "stars": 42,
         "license": "MIT",
         "last_push": "2026-11-30",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6335,8 +6382,8 @@
       "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -6344,7 +6391,7 @@
         "license": "MIT",
         "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6358,8 +6405,8 @@
       "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
@@ -6367,7 +6414,7 @@
         "license": "Apache-2.0",
         "last_push": "2026-11-25",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6381,16 +6428,16 @@
       "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 47,
+        "stars": 48,
         "license": "MIT",
         "last_push": "2026-10-25",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6404,16 +6451,16 @@
       "status": "probation",
       "first_seen": "2026-11-16",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 69,
+        "stars": 73,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-06",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6427,16 +6474,16 @@
       "status": "listed",
       "first_seen": "2026-11-16",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 369,
+        "stars": 371,
         "license": "MIT",
         "last_push": "2026-10-08",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6450,16 +6497,16 @@
       "status": "listed",
       "first_seen": "2026-11-16",
       "listed_since": "2026-12-01",
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
       "sightings": 3,
       "evidence": {
-        "stars": 50,
+        "stars": 57,
         "license": "MIT",
-        "last_push": "2026-11-30",
+        "last_push": "2026-12-03",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
@@ -6887,20 +6934,20 @@
       "status": "probation",
       "first_seen": "2026-11-23",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
-      "sightings": 2,
+      "sightings": 3,
       "evidence": {
-        "stars": 36,
+        "stars": 35,
         "license": "MIT",
         "last_push": "2026-11-05",
         "kind": "github",
-        "method": "GitHub API 2026-12-01"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": "2026-12-01",
-      "notes": "Sighting 1 of 3. Cloudflare Pages and Workers build status for Herdr: live dashboard pane, sidebar status, and deploy failure notifications. 35★, MIT, push 2026-11-05 (18 days). herdr-plugin.toml confirmed. Sighting 2 of 3; promoted to probation. (2026-12-01)"
+      "notes": "Sighting 1 of 3. Cloudflare Pages and Workers build status for Herdr: live dashboard pane, sidebar status, and deploy failure notifications. 35★, MIT, push 2026-11-05 (18 days). herdr-plugin.toml confirmed. Sighting 2 of 3; promoted to probation. (2026-12-01) | Sighting 3 of 3 (2026-12-07). Extras at cap (8/8); cap-blocked. Priority listing when Extras opens."
     },
     {
       "id": "news-ycombinator-com-item?id=50298436",
@@ -6953,46 +7000,184 @@
       "url": "https://github.com/kccarlos/herdr-sheepdog",
       "title": "herdr-sheepdog",
       "section": "Phone and mobile",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-12-01",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
-      "sightings": 1,
+      "sightings": 2,
       "evidence": {
-        "stars": 26,
+        "stars": 27,
         "license": "MIT",
-        "last_push": "2026-12-01",
+        "last_push": "2026-12-07",
         "kind": "github",
-        "method": "GitHub API 2026-12-01; herdr-plugin.toml at root verified"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
-      "notes": "Sighting 1 of 3. Voice-first agent harness for Herdr: manage Herdr agents hands-free with real-time speech-to-speech; iPhone app included. herdr-plugin.toml at root."
+      "notes": "Sighting 1 of 3. Voice-first agent harness for Herdr: manage Herdr agents hands-free with real-time speech-to-speech; iPhone app included. herdr-plugin.toml at root. | Sighting 2 of 3 (2026-12-07): 27 stars, MIT, pushed 2026-12-07. Earliest listing: 2026-12-21."
     },
     {
       "id": "github-com-ChmaraX-herdr-chat",
       "url": "https://github.com/ChmaraX/herdr-chat",
       "title": "herdr-chat",
       "section": "Orchestration and agent status",
-      "status": "candidate",
+      "status": "probation",
       "first_seen": "2026-12-01",
       "listed_since": null,
-      "last_verified": "2026-12-01",
-      "last_ok": "2026-12-01",
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
       "strikes": 0,
-      "sightings": 1,
+      "sightings": 2,
       "evidence": {
-        "stars": 37,
+        "stars": 46,
         "license": "MIT",
         "last_push": "2026-12-01",
         "kind": "github",
-        "method": "GitHub API 2026-12-01; herdr-mod, no herdr-plugin.toml at root"
+        "method": "GitHub API 2026-12-07"
       },
       "exempt_from_probation": false,
       "last_change": null,
-      "notes": "Sighting 1 of 3. Native chat interface for Pi, Claude Code and Codex agents running in Herdr. herdr-mod (no manifest), Herdr-specific. Same author as herdr-nvim and herdr-gitview."
+      "notes": "Sighting 1 of 3. Native chat interface for Pi, Claude Code and Codex agents running in Herdr. herdr-mod (no manifest), Herdr-specific. Same author as herdr-nvim and herdr-gitview. | Sighting 2 of 3 (2026-12-07): 46 stars, MIT, pushed 2026-12-01. Earliest listing: 2026-12-21."
+    },
+    {
+      "id": "github-com-stefanoginella-herdr-powertools",
+      "url": "https://github.com/stefanoginella/herdr-powertools",
+      "title": "herdr-powertools",
+      "section": "Extras",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "listed_since": null,
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
+      "strikes": 0,
+      "sightings": 1,
+      "evidence": {
+        "stars": 151,
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07",
+        "kind": "github",
+        "method": "GitHub API 2026-12-07; README opened: collection of 14 mods for the Herdr desktop app (agent-usage, file-explorer, git-diff, git-panel, go-to-file, spaces-sidebar, etc.)."
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Sighting 1 of 3. Collection of 14 mods for the Herdr desktop app: file-explorer, git-diff, git-panel, project-search, quick-actions, spaces-sidebar, agent-usage, and more. Herdr-specific (Herdr desktop app only). No herdr-plugin.toml at root; each package has a mod.json under packages/. 151 stars, Apache-2.0, pushed 2026-12-07."
+    },
+    {
+      "id": "github-com-alexarthurs-herdr-notes",
+      "url": "https://github.com/alexarthurs/herdr-notes",
+      "title": "herdr-notes",
+      "section": "Extras",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "listed_since": null,
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
+      "strikes": 0,
+      "sightings": 1,
+      "evidence": {
+        "stars": 25,
+        "license": "MIT",
+        "last_push": "2026-10-17",
+        "kind": "github",
+        "method": "GitHub API 2026-12-07; description: Persistent markdown notes pane for herdr - one note per workspace, rendered preview + edit mode, autosaves and survives restarts."
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Sighting 1 of 3. Persistent markdown notes pane for Herdr: one note per workspace, preview + edit, autosaves. Herdr-specific (herdr-plugin topic). 25 stars (at bar), MIT, pushed 2026-10-17 (51 days — within liveness bar). Same author as herdr-sidebar. Earliest listing: 2027-01-04 if still qualifying."
+    },
+    {
+      "id": "github-com-GaganSD-coding-agent-toolkit",
+      "url": "https://github.com/GaganSD/coding-agent-toolkit",
+      "title": "coding-agent-toolkit",
+      "section": "Orchestration and agent status",
+      "status": "candidate",
+      "first_seen": "2026-12-07",
+      "listed_since": null,
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
+      "strikes": 0,
+      "sightings": 1,
+      "evidence": {
+        "stars": 104,
+        "license": "MIT",
+        "last_push": "2026-12-06",
+        "kind": "github",
+        "method": "GitHub API 2026-12-07; herdr-insights/README.md opened: Herdr dashboard for coding-agent token usage. Requires a running Herdr."
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Sighting 1 of 3. Agentic coding tools for Pi and Herdr. herdr-insights: a Herdr dashboard for token usage across Claude Code, Codex, Pi, OpenCode, Antigravity; uses Herdr mod system. Herdr-specific component (requires running Herdr). Also ships Pi tools. 104 stars, MIT, pushed 2026-12-06. Section: Orchestration at cap (8/8); will need replace decision if it reaches listing."
+    },
+    {
+      "id": "github-com-strukto-ai-mirage",
+      "url": "https://github.com/strukto-ai/mirage",
+      "title": "mirage",
+      "section": null,
+      "status": "rejected",
+      "first_seen": "2026-12-07",
+      "listed_since": null,
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
+      "strikes": 0,
+      "sightings": 0,
+      "evidence": {
+        "stars": 4018,
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07",
+        "kind": "github",
+        "method": "GitHub API 2026-12-07; herdr-plugin.toml at plugins/herdr/herdr-plugin.toml."
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Not Herdr-specific. General virtual terminal platform for AI agents; has plugins/herdr/ alongside plugins/hermes/ and plugins/mirage/ — supports multiple workspace managers (dsh-plugin, herdr-plugin). 4,018 stars, Apache-2.0."
+    },
+    {
+      "id": "github-com-vladar107-claudescope",
+      "url": "https://github.com/vladar107/claudescope",
+      "title": "claudescope",
+      "section": null,
+      "status": "rejected",
+      "first_seen": "2026-12-07",
+      "listed_since": null,
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
+      "strikes": 0,
+      "sightings": 0,
+      "evidence": {
+        "stars": 26,
+        "license": "MIT",
+        "last_push": "2026-12-06",
+        "kind": "github",
+        "method": "GitHub API 2026-12-07."
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Not Herdr-specific. General coding-agent session viewer for Claude Code, Codex, Copilot, Junie, opencode, pi, Antigravity, Grok. Herdr is one supported host among many."
+    },
+    {
+      "id": "github-com-nwiizo-ccswarm",
+      "url": "https://github.com/nwiizo/ccswarm",
+      "title": "ccswarm",
+      "section": null,
+      "status": "rejected",
+      "first_seen": "2026-12-07",
+      "listed_since": null,
+      "last_verified": "2026-12-07",
+      "last_ok": "2026-12-07",
+      "strikes": 0,
+      "sightings": 0,
+      "evidence": {
+        "stars": 156,
+        "license": "MIT",
+        "last_push": "2026-12-07",
+        "kind": "github",
+        "method": "GitHub API 2026-12-07."
+      },
+      "exempt_from_probation": false,
+      "last_change": null,
+      "notes": "Not Herdr-specific. YAML workflow runner for Claude Code and Codex; Herdr is used as the execution environment but the tool is not Herdr-specific."
     }
   ],
   "trending_policy": "Trending items are exempt from the probation rule and are NOT sources: they are dated, sourced news items dropped after ~8 weeks or when superseded. A trending item never graduates into `sources` automatically — an entry must clear the normal bar on its own.",
@@ -7027,14 +7212,14 @@
       ]
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-07",
       "kind": "growth",
-      "expires": "2027-01-26",
-      "text": "53,819 stars on 2026-12-01, up from 52,409 on 2026-11-23 (1,410 in 8 days). The plugin marketplace holds 2,279 repositories; 105 clear this list's 25-star bar, up from 103. herdr-core crossed 1,000 stars (now 1,020).",
+      "expires": "2027-02-02",
+      "text": "54,543 stars on 2026-12-07, up from 53,819 on 2026-12-01 (724 in 6 days). The plugin marketplace holds 2,307 repositories; 107 clear this list's 25-star bar. herdr-core: 1,121 stars · herdr-app: 3,966 stars.",
       "sources": [
         "https://github.com/herdrdev/herdr",
         "https://github.com/herdrdev/herdr-core",
-        "https://herdr.dev/tui/plugins/"
+        "https://github.com/herdrdev/herdr-app"
       ]
     }
   ]
