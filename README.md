@@ -2,15 +2,15 @@
 
 > Curated links for [Herdr](https://herdr.dev) — the terminal workspace manager for AI coding agents.
 
-Herdr's plugin marketplace is unmoderated: any repository tagged `herdr-plugin` appears in it, and there were **2,348** of them when this list was last audited. This list is the opposite — a short set of things with a track record.
+Herdr's plugin marketplace is unmoderated: any repository tagged `herdr-plugin` appears in it, and there were **2,400** of them when this list was last audited. This list is the opposite — a short set of things with a track record.
 
 **Inclusion bar:** a license, a push within the last 60 days, no archive notice, and a track record — **25+ stars on GitHub, or 10+ on GitLab or Codeberg**, where the same number means considerably more. Official Herdr resources are exempt from the star rule. Articles need to be substantive first-hand accounts, not SEO filler. Entries link to a project's canonical home, never to a mirror.
 
 **Host coverage:** GitHub, GitLab, and Codeberg were all searched. Nothing on GitLab or Codeberg clears the bar today — the closest is a 1-star Codeberg todo tool of uncertain Herdr relevance; the genuine Herdr plugins found there all sit at 0 stars, tracked in [`data/sources.json`](data/sources.json) for re-checking. Worth knowing if you host there: `herdr plugin install` takes a GitHub `owner/repo` only, so a plugin hosted elsewhere is installed by cloning it and running `herdr plugin link <path>`.
 
-**How the plugin entries were picked:** every repository in Herdr's [marketplace](https://herdr.dev/tui/plugins/) with 25+ stars — 110 of the 2,348+ — ranked and checked one by one. What is missing is missing on purpose: personal dotfiles repositories, tools where Herdr is one interchangeable backend among several rather than the point, and otherwise-qualifying projects that ship no license, including `pi-extensible-workflows` (⭐ 255), `herdr-board` (⭐ 201), and `herdr-tab-smart-rename` (⭐ 79). They are recorded in [`data/sources.json`](data/sources.json) and go back under review the moment a license appears. `herdrm` (⭐ 796), a native macOS agent console, adopted one on 2026-09-10, but it is the noncommercial PolyForm license, so it is tracked rather than headed here until noncommercial terms are confirmed to clear the bar.
+**How the plugin entries were picked:** every repository in Herdr's [marketplace](https://herdr.dev/tui/plugins/) with 25+ stars — 113 of the 2,400+ — ranked and checked one by one. What is missing is missing on purpose: personal dotfiles repositories, tools where Herdr is one interchangeable backend among several rather than the point, and otherwise-qualifying projects that ship no license, including `pi-extensible-workflows` (⭐ 256), `herdr-board` (⭐ 201), and `herdr-tab-smart-rename` (⭐ 79). They are recorded in [`data/sources.json`](data/sources.json) and go back under review the moment a license appears. `herdrm` (⭐ 796), a native macOS agent console, adopted one on 2026-09-10, but it is the noncommercial PolyForm license, so it is tracked rather than headed here until noncommercial terms are confirmed to clear the bar.
 
-**Signals collected:** 2026-12-14, via the GitHub, GitLab, and Codeberg APIs and by reading each linked page. Star counts move; treat them as an order of magnitude.
+**Signals collected:** 2026-12-21, via the GitHub, GitLab, and Codeberg APIs and by reading each linked page. Star counts move; treat them as an order of magnitude.
 
 ## Contents
 
@@ -34,17 +34,17 @@ Herdr's plugin marketplace is unmoderated: any repository tagged `herdr-plugin` 
 
 Everything else in this list is deliberately slow. This section is the opposite: news, releases, and notable use, refreshed weekly. Items are dated, carry a source, and are dropped once they are ~8 weeks old or superseded — so an empty-ish Trending section means a quiet month, not a neglected list.
 
-**Refreshed:** 2026-12-14.
+**Refreshed:** 2026-12-21.
 
 - **2026-10-30 · Release** — Herdr released a **native desktop app** ([herdrdev/herdr-app](https://github.com/herdrdev/herdr-app), Apache-2.0): macOS, Linux, and Windows, bundling herdr-core for standalone use while still supporting an existing Herdr 1 daemon. [HN thread (367 upvotes)](https://news.ycombinator.com/item?id=50298436) · [Install](https://github.com/herdrdev/herdr-app#install)
-- **2026-12-14 · Growth** — **55,404** stars on 2026-12-14, up from 54,543 on 2026-12-07 (861 in 7 days). The plugin marketplace holds **2,348** repositories; 110 clear this list's 25-star bar. herdr-core: **1,223 stars** · herdr-app: **4,139 stars**. [Repository](https://github.com/herdrdev/herdr) · [herdr-core](https://github.com/herdrdev/herdr-core) · [Marketplace](https://herdr.dev/tui/plugins/)
+- **2026-12-21 · Growth** — **56,067** stars on 2026-12-21, up from 55,404 on 2026-12-14 (663 in 7 days). The plugin marketplace holds **2,400** repositories; 113 clear this list's 25-star bar. herdr-core: **1,348 stars** · herdr-app: **4,287 stars**. [Repository](https://github.com/herdrdev/herdr) · [herdr-core](https://github.com/herdrdev/herdr-core) · [Marketplace](https://herdr.dev/tui/plugins/)
 
 ## Official
 
 - [Blog](https://herdr.dev/blog/) — Release notes, engineering write-ups, and company news. The primary source for everything in Trending above.
-- [herdrdev/herdr](https://github.com/herdrdev/herdr) — The tool itself: a single Rust binary giving workspaces, tiled panes, and agent state detection inside your existing terminal. ⭐ 55.4k · Apache-2.0
-- [Herdr desktop app](https://github.com/herdrdev/herdr-app) — Native desktop app for macOS, Linux, and Windows: workspaces, terminals, and agent monitoring in a notarized Rust/GPUI app. Bundles herdr-core; a separate Herdr 1 install is optional. ⭐ 4.1k · Apache-2.0
-- [herdr-core](https://github.com/herdrdev/herdr-core) — The headless terminal runtime: an SSH endpoint and no native UI; what the desktop app bundles and what server-side installs run. ⭐ 1.2k · Apache-2.0
+- [herdrdev/herdr](https://github.com/herdrdev/herdr) — The tool itself: a single Rust binary giving workspaces, tiled panes, and agent state detection inside your existing terminal. ⭐ 56.1k · Apache-2.0
+- [Herdr desktop app](https://github.com/herdrdev/herdr-app) — Native desktop app for macOS, Linux, and Windows: workspaces, terminals, and agent monitoring in a notarized Rust/GPUI app. Bundles herdr-core; a separate Herdr 1 install is optional. ⭐ 4.3k · Apache-2.0
+- [herdr-core](https://github.com/herdrdev/herdr-core) — The headless terminal runtime: an SSH endpoint and no native UI; what the desktop app bundles and what server-side installs run. ⭐ 1.3k · Apache-2.0
 - [Documentation](https://herdr.dev/tui/docs/) — Install, concepts, session state, configuration, agents, plugins, and the socket API.
 - [Socket API](https://herdr.dev/tui/docs/socket-api/) — The local Unix socket that lets scripts and agents create panes, read other panes, and subscribe to state changes. The reason Herdr is programmable rather than just usable.
 - [Plugin marketplace](https://herdr.dev/tui/plugins/) — Auto-generated index of every repository tagged `herdr-plugin`. No review queue, so bring judgement; this list is one filter over it.
@@ -54,36 +54,36 @@ Everything else in this list is deliberately slow. This section is the opposite:
 
 - [zoetrope](https://github.com/furkankly/zoetrope) — Watch a Claude Code or Codex session as a live flow graph — in terminal or browser. Herdr plugin at the repo root. ⭐ 1.2k · MIT
 - [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) — Code-review and file-viewer sidebar: comment on an agent's diff and send the comments back to it. ⭐ 1.1k · MIT
-- [herdr-annotate](https://github.com/plannotator/herdr-annotate) — Comment on any terminal text, review whole Markdown documents and agent replies, and send the feedback straight back to the agent. Prebuilt binary, Herdr 0.8.0+. ⭐ 837 · MIT
-- [herdr-file-viewer](https://github.com/smarzban/herdr-file-viewer) — Git-aware read-only file viewer: tree plus content pane with diffs, rendered markdown, and syntax highlighting. Safe to point at untrusted repositories. ⭐ 742 · MIT
-- [herdr-sidebar](https://github.com/alexarthurs/herdr-sidebar) — VS Code-style sidebar combining a file explorer and git source control in one pane. ⭐ 568 · MIT
-- [herdr-hunk-diff](https://github.com/jhochenbaum/herdr-hunk-diff) — Review an agent's diff hunk by hunk and send inline comments back to the agent that wrote it. Finer-grained than herdr-reviewr's sidebar; needs Herdr 0.8.0+ and Node 22.12+, macOS and Linux only. ⭐ 152 · MIT
+- [herdr-annotate](https://github.com/plannotator/herdr-annotate) — Comment on any terminal text, review whole Markdown documents and agent replies, and send the feedback straight back to the agent. Prebuilt binary, Herdr 0.8.0+. ⭐ 845 · MIT
+- [herdr-file-viewer](https://github.com/smarzban/herdr-file-viewer) — Git-aware read-only file viewer: tree plus content pane with diffs, rendered markdown, and syntax highlighting. Safe to point at untrusted repositories. ⭐ 746 · MIT
+- [herdr-sidebar](https://github.com/alexarthurs/herdr-sidebar) — VS Code-style sidebar combining a file explorer and git source control in one pane. ⭐ 577 · MIT
+- [herdr-hunk-diff](https://github.com/jhochenbaum/herdr-hunk-diff) — Review an agent's diff hunk by hunk and send inline comments back to the agent that wrote it. Finer-grained than herdr-reviewr's sidebar; needs Herdr 0.8.0+ and Node 22.12+, macOS and Linux only. ⭐ 154 · MIT
 - [herdr-file-annotator](https://github.com/JonasBaeumer/herdr-file-annotator) — Opens a review pane in your workspace: select lines, tag a note as fix, verify, question, or nit, and it goes back to the agent instead of being dictated into the prompt. ⭐ 65 · MIT
 
 ## Navigation and layout
 
-- [herdr-bar](https://github.com/jeffarese/herdr-bar) — Cmd+K quick switcher for any tab, pane, agent, repo, or branch, plus agent icons and automatic tab titles from Claude and Codex tasks. ⭐ 231 · MIT
-- [herdr-navigator](https://github.com/thanhdat77/herdr-navigator) — Jump to any workspace, agent, project, session, remote, or directory from a single prompt. ⭐ 192 · MIT
-- [herdr-spreader](https://github.com/yuk1ty/herdr-spreader) — Spread and distribute your workspace across Herdr sessions: a pane-layout manager and session spreader with hot-reload support. ⭐ 147 · MIT
-- [herdr-plugin-manager](https://github.com/speardragon/herdr-plugin-manager) — Plugin manager inside Herdr: see installed plugins, check for updates, install or remove, with per-plugin status badges. ⭐ 91 · MIT
-- [omarchy-herdr](https://github.com/jankeesvw/omarchy-herdr) — Omarchy bar widget that shows the count and contents of running Herdr servers; one click opens the session in Herdr. Built for Omarchy (DHH's Arch-based Linux distribution) but works in any bar that supports it. ⭐ 62 · MIT
+- [herdr-bar](https://github.com/jeffarese/herdr-bar) — Cmd+K quick switcher for any tab, pane, agent, repo, or branch, plus agent icons and automatic tab titles from Claude and Codex tasks. ⭐ 232 · MIT
+- [herdr-navigator](https://github.com/thanhdat77/herdr-navigator) — Jump to any workspace, agent, project, session, remote, or directory from a single prompt. ⭐ 191 · MIT
+- [herdr-spreader](https://github.com/yuk1ty/herdr-spreader) — Spread and distribute your workspace across Herdr sessions: a pane-layout manager and session spreader with hot-reload support. ⭐ 149 · MIT
+- [herdr-mods](https://github.com/munza/herdr-mods) — Herdr Desktop mods via Herdr's own mod API: Git panel, file browser, sidebar, tab bar, settings, search, alerts, and PR/issue panels; install one or all as the Estro layout. ⭐ 68 · Apache-2.0
+- [omarchy-herdr](https://github.com/jankeesvw/omarchy-herdr) — Omarchy bar widget that shows the count and contents of running Herdr servers; one click opens the session in Herdr. Built for Omarchy (DHH's Arch-based Linux distribution) but works in any bar that supports it. ⭐ 65 · MIT
+- [herdr-workflows](https://github.com/aorumbayev/herdr-workflows) — Record a repeated sequence in a Herdr pane as a short YAML workflow file and replay it from a hotkey; steps can run shell commands, start coding agents and wait for them, call Herdr API methods, or chain other workflows. ⭐ 56 · MIT
 - [herdr-sessionizer](https://github.com/andrewchng/herdr-sessionizer) — Fuzzy-open projects and worktrees, then bootstrap workspaces from declarative TOML. For the tmux-sessionizer crowd. ⭐ 54 · MIT
 - [herdr-plugin-sesh](https://github.com/fullerzz/herdr-plugin-sesh) — Sesh-style workspace picker TUI, integrated with zoxide so frequently used directories surface first. ⭐ 53 · MIT
-- [herdr-workflows](https://github.com/aorumbayev/herdr-workflows) — Record a repeated sequence in a Herdr pane as a short YAML workflow file and replay it from a hotkey; steps can run shell commands, start coding agents and wait for them, call Herdr API methods, or chain other workflows. ⭐ 54 · MIT
 
 ## Browsers and viewers
 
 - [terminal-browser](https://github.com/zenbu-labs/terminal-browser) — A real browser rendered inside your terminal, with a Herdr plugin in `zenbu-labs/terminal-browser/herdr-plugin`. ⭐ 5.4k · MIT
 - [terminal-code](https://github.com/zenbu-labs/terminal-code) — VS Code inside your terminal, from the terminal-browser team, with the same split-pane Herdr plugin in `zenbu-labs/terminal-code/herdr-plugin`. ⭐ 2.3k · MIT
-- [termscope](https://github.com/iurysza/termscope) — Open files and links already visible on your terminal screen in a split. ⭐ 71 · MIT
-- [herdr-web-browser](https://github.com/MattJColes/herdr-web-browser) — A web browser beside your coding agent: previews, page debugging and Chrome logins, built directly into Herdr. ⭐ 65 · MIT
+- [termscope](https://github.com/iurysza/termscope) — Open files and links already visible on your terminal screen in a split. ⭐ 72 · MIT
+- [herdr-web-browser](https://github.com/MattJColes/herdr-web-browser) — A web browser beside your coding agent: previews, page debugging and Chrome logins, built directly into Herdr. ⭐ 76 · MIT
 - [herdr-browser](https://github.com/StructuPath/herdr-browser) — Drivable agent-browser pane for Herdr with live streaming, real interaction, adaptive rendering, console/page errors, recording, and localhost routing. ⭐ 36 · MIT
 
 ## Git and worktrees
 
-- [herdr-worktrunk](https://github.com/devashish2203/herdr-worktrunk) — Switch, create, and remove git worktrees through worktrunk without leaving Herdr. ⭐ 198 · MIT
-- [herdr-git-graph](https://github.com/rabeeh-ta/herdr-git-graph) — Git Graph for the Herdr desktop app: commit lanes, branch and tag labels, double-click checkout, and right-click git actions. ⭐ 60 · MIT
-- [herdr-gitview](https://github.com/ChmaraX/herdr-gitview) — Git review panel for Herdr: browse diffs, edit in nvim, stage and commit, and send review notes back to the agent. ⭐ 75 · MIT
+- [herdr-worktrunk](https://github.com/devashish2203/herdr-worktrunk) — Switch, create, and remove git worktrees through worktrunk without leaving Herdr. ⭐ 200 · MIT
+- [herdr-git-graph](https://github.com/rabeeh-ta/herdr-git-graph) — Git Graph for the Herdr desktop app: commit lanes, branch and tag labels, double-click checkout, and right-click git actions. ⭐ 61 · MIT
+- [herdr-gitview](https://github.com/ChmaraX/herdr-gitview) — Git review panel for Herdr: browse diffs, edit in nvim, stage and commit, and send review notes back to the agent. ⭐ 78 · MIT
 
 ## Remote access
 
@@ -97,11 +97,11 @@ Everything else in this list is deliberately slow. This section is the opposite:
 
 ## Phone and mobile
 
-- [collie](https://github.com/AltanS/collie) — PWA for managing Herdr from your phone over a tailnet: see which agents are blocked, read panes, reply, and get push notifications. ⭐ 1.7k · MIT
-- [Heeler](https://github.com/ZingerLittleBee/Heeler) — Native iOS agent console: every agent on your machines sorted by who needs you, a live terminal to steer, and a full-keyboard composer. ⭐ 1,021 · Apache-2.0
-- [remux](https://github.com/h3nock/remux) — Native iOS client for Herdr: session list, pane content, reply, and push notifications in a native SwiftUI app. ⭐ 560 · MIT
+- [collie](https://github.com/AltanS/collie) — PWA for managing Herdr from your phone over a tailnet: see which agents are blocked, read panes, reply, and get push notifications. ⭐ 1.8k · MIT
+- [Heeler](https://github.com/ZingerLittleBee/Heeler) — Native iOS agent console: every agent on your machines sorted by who needs you, a live terminal to steer, and a full-keyboard composer. ⭐ 1,039 · Apache-2.0
+- [remux](https://github.com/h3nock/remux) — Native iOS client for Herdr: session list, pane content, reply, and push notifications in a native SwiftUI app. ⭐ 562 · MIT
 - [herdr-mobile-relay](https://github.com/0cv/herdr-mobile-relay) — Mobile web app for approving and monitoring agents remotely — the approvals half of the problem. ⭐ 406
-- [pitupitu](https://github.com/klarluft/pitupitu) — Talk to Claude Code and Codex by voice, from your phone, on any of your machines. Open-source; your agents run in Herdr panes on your hardware. ⭐ 202 · Apache-2.0
+- [pitupitu](https://github.com/klarluft/pitupitu) — Talk to Claude Code and Codex by voice, from your phone, on any of your machines. Open-source; your agents run in Herdr panes on your hardware. ⭐ 196 · Apache-2.0
 - [pairfob](https://github.com/arronKler/pairfob) — Your Herdr agents on your phone over an end-to-end encrypted peer-to-peer channel; the computer dials out so no inbound ports or VPN are required. Read, reply, approve, and get push alerts. ⭐ 187 · Apache-2.0
 - [whip](https://github.com/kosumic/whip) — Android app for supervising Herdr over SSH or Tailscale, falling back to a plain SSH shell when Herdr is not there. Note the AGPL-3.0 copyleft. ⭐ 164 · AGPL-3.0
 - [herdr-telegram-agents](https://github.com/permgps/herdr-telegram-agents) — Telegram bot bridge for Herdr agents: receive agent status, answer prompts, and send commands from any Telegram client. ⭐ 98 · MIT
@@ -155,7 +155,7 @@ Everything else in this list is deliberately slow. This section is the opposite:
 
 ## Related lists
 
-- [yigitkonur/awesome-herdr](https://github.com/yigitkonur/awesome-herdr) — The established curated index of the Herdr ecosystem: tools, workflows, configs, clients, skills, and integrations. Broader than this list; check it before concluding something does not exist. ⭐ 344 · MIT
+- [yigitkonur/awesome-herdr](https://github.com/yigitkonur/awesome-herdr) — The established curated index of the Herdr ecosystem: tools, workflows, configs, clients, skills, and integrations. Broader than this list; check it before concluding something does not exist. ⭐ 375 · MIT
 
 ## Contributing
 
